@@ -52,7 +52,7 @@ a {
   height: 112px;
   object-fit: contain;
   display: block;
-  filter: drop-shadow(0 0 14px rgba(228,189,98,.18));
+  margin: auto;
 }
 
 nav {
@@ -81,6 +81,46 @@ nav a[aria-current="page"] {
   border-color: var(--gold);
 }
 
+/* HOMEPAGE HERO BACKGROUND */
+
+.hero {
+  min-height: 680px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 20px;
+  background:
+    linear-gradient(rgba(0,0,0,.25), rgba(0,0,0,.55)),
+    url("https://raw.githubusercontent.com/DJTamwoOfficial/dj-tamwo-website/main/DJ%20Tamwo_%20Bringing%20Celebrations%20to%20Life.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.hero-content {
+  max-width: 850px;
+  padding: 35px;
+  text-shadow: 0 4px 20px #000;
+}
+
+.hero-content h1 {
+  font-family: 'Cinzel', serif;
+  color: var(--gold);
+  font-size: clamp(45px, 8vw, 90px);
+  letter-spacing: 6px;
+  margin-bottom: 12px;
+}
+
+.hero-content p {
+  color: white;
+  font-size: clamp(18px, 3vw, 25px);
+  margin: 15px 0 30px;
+}
+
+/* OTHER PAGE HEROES */
+
 .page-hero {
   text-align: center;
   padding: 110px 20px 95px;
@@ -96,7 +136,6 @@ nav a[aria-current="page"] {
   font-size: clamp(38px, 6vw, 65px);
   letter-spacing: 3px;
   margin-bottom: 15px;
-  text-shadow: 0 5px 25px #000;
 }
 
 .page-hero p {
@@ -106,7 +145,7 @@ nav a[aria-current="page"] {
   font-size: 16px;
 }
 
-main section {
+main section:not(.hero) {
   padding: 85px 8%;
 }
 
@@ -384,11 +423,16 @@ footer strong {
     letter-spacing: 1px;
   }
 
+  .hero {
+    min-height: 480px;
+    background-position: center;
+  }
+
   .page-hero {
     padding: 75px 18px;
   }
 
-  main section {
+  main section:not(.hero) {
     padding: 55px 6%;
   }
 
