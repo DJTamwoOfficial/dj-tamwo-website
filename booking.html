@@ -1,1 +1,329 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Booking | DJ Tamwo</title><link rel="stylesheet" href="styles.css"></head><body><header class="site-header"><a href="index.html" aria-label="DJ Tamwo home"><img class="site-logo" src="a_vibrant_high_gloss_graphic_logo_poster_on_blac.png" alt="DJ Tamwo logo"></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="music.html">Music</a><a href="booking.html" aria-current="page">Booking</a><a href="contact.html">Contact</a></nav></header><main><section class="page-hero"><h1>Book DJ Tamwo</h1><p>Planning an event? Send a booking request and DJ Tamwo will review the details and contact you about availability.</p></section><section class="dark-section"><div class="booking-layout"><aside class="info-panel"><h2>Before You Submit</h2><p>Share your event details so the request can be reviewed. You can also use the contact page if you have a question.</p><p style="margin-top:18px"><a class="button" href="contact.html">Contact DJ Tamwo</a></p></aside><form class="form-panel" action="https://formsubmit.co/brandenkamwo@gmail.com" method="POST"><h2>Booking Request Form</h2><input type="hidden" name="_subject" value="New DJ Tamwo Booking Request"><input type="hidden" name="_template" value="table"><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off"><label for="client-name">Your Name *</label><input id="client-name" type="text" name="Client Name" placeholder="Enter your name" maxlength="100" autocomplete="name" required><label for="client-email">Your Email *</label><input id="client-email" type="email" name="email" placeholder="Enter your email" maxlength="150" autocomplete="email" required><label for="event-type">Type of Event *</label><select id="event-type" name="Event Type" required><option value="">Choose an event</option><option>Birthday Party</option><option>Wedding</option><option>School Event</option><option>Private Celebration</option><option>Other</option></select><label for="event-date">Event Date *</label><input id="event-date" type="date" name="Event Date" required><label for="event-location">Event City or Venue *</label><input id="event-location" type="text" name="Event City or Venue" placeholder="Enter the city or venue" maxlength="150" required><label for="guest-count">Estimated Number of Guests</label><select id="guest-count" name="Estimated Guests"><option value="">Choose an estimate</option><option>Under 50</option><option>50–100</option><option>101–200</option><option>201–300</option><option>More than 300</option><option>Not sure yet</option></select><label for="music-requests">Music Requests & Additional Details</label><textarea id="music-requests" name="Music Requests and Details" placeholder="Tell us about the event, music preferences, and anything else important." maxlength="2000"></textarea><button type="submit" class="button">Send Booking Request</button><p class="form-note">This is a request only, not a confirmed booking. DJ Tamwo will review the details and contact you. A date is not reserved until the booking is approved. The form still needs its FormSubmit email activation completed before it can receive requests.</p></form></div><div class="calendar-wrap"><h2>Booking Availability</h2><p class="section-intro">Check the calendar for dates marked as busy. Availability is subject to confirmation.</p><iframe class="calendar-frame" src="https://calendar.google.com/calendar/embed?src=c_be3ac6d10702b5f1fcdaf8c5049f7a80f385c17e47e4e6172e819a365b14a4d7%40group.calendar.google.com&amp;ctz=America%2FNew_York" title="DJ Tamwo booking availability calendar" loading="lazy"></iframe></div></section></main><footer><p><strong>DJ TAMWO</strong></p><p>Bringing Every Celebration to Life!</p><p>© 2026 DJ Tamwo. All rights reserved.</p></footer></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Request a DJ booking with DJ Tamwo. Check availability and send your event details.">
+<title>Booking | DJ Tamwo</title>
+<link rel="stylesheet" href="styles.css">
+
+<style>
+.booking-hero {
+  min-height:360px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:60px 20px;
+  background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.83)),
+    url("./DJ%20Tamwo_%20Bringing%20Celebrations%20to%20Life.png") center/cover no-repeat;
+  border-bottom:1px solid #b9954b;
+}
+.booking-hero h1 {
+  color:#e4bd62;
+  font-family:'Cinzel',serif;
+  font-size:clamp(38px,7vw,65px);
+  letter-spacing:3px;
+}
+.booking-hero p {
+  color:white;
+  max-width:650px;
+  margin-top:15px;
+  line-height:1.8;
+}
+.booking-heading {
+  text-align:center;
+  margin-bottom:35px;
+}
+.booking-heading h2 {
+  color:#e4bd62;
+  font-family:'Cinzel',serif;
+  font-size:30px;
+}
+.booking-heading p {
+  color:#c3c9c2;
+  margin-top:10px;
+}
+.booking-layout {
+  max-width:1150px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:minmax(250px,.8fr) minmax(300px,1.5fr);
+  gap:28px;
+  align-items:start;
+}
+.booking-info {
+  background:linear-gradient(145deg,#17271c,#080d09);
+  border:1px solid rgba(228,189,98,.4);
+  border-radius:13px;
+  padding:30px;
+}
+.booking-info h2 {
+  color:#e4bd62;
+  font-family:'Cinzel',serif;
+  margin-bottom:18px;
+}
+.booking-info p {
+  color:#c3c9c2;
+  line-height:1.8;
+  font-size:14px;
+}
+.booking-info .info-line {
+  margin-top:24px;
+  padding-top:20px;
+  border-top:1px solid rgba(228,189,98,.25);
+}
+.booking-form {
+  background:linear-gradient(145deg,#142019,#090e0a);
+  border:1px solid rgba(228,189,98,.4);
+  border-radius:13px;
+  padding:35px;
+}
+.booking-form h2 {
+  color:#e4bd62;
+  font-family:'Cinzel',serif;
+  font-size:25px;
+  margin-bottom:25px;
+}
+.booking-form label {
+  display:block;
+  color:#e8e8df;
+  font-size:14px;
+  font-weight:600;
+  margin:17px 0 8px;
+}
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  width:100%;
+  padding:13px 14px;
+  background:#080d09;
+  color:white;
+  border:1px solid #465348;
+  border-radius:7px;
+  font:inherit;
+  font-size:14px;
+  outline:none;
+}
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus {
+  border-color:#e4bd62;
+  box-shadow:0 0 0 2px rgba(228,189,98,.12);
+}
+.booking-form textarea {
+  min-height:130px;
+  resize:vertical;
+}
+.booking-form button {
+  width:100%;
+  margin-top:25px;
+  cursor:pointer;
+}
+.form-note {
+  color:#aeb9ae;
+  font-size:12px;
+  line-height:1.7;
+  margin-top:18px;
+}
+.calendar-section {
+  max-width:1150px;
+  margin:65px auto 0;
+}
+.calendar-heading {
+  text-align:center;
+  margin-bottom:25px;
+}
+.calendar-heading h2 {
+  color:#e4bd62;
+  font-family:'Cinzel',serif;
+  font-size:30px;
+}
+.calendar-heading p {
+  color:#c3c9c2;
+  margin-top:10px;
+}
+.calendar-box {
+  padding:15px;
+  background:#101a13;
+  border:1px solid rgba(228,189,98,.4);
+  border-radius:13px;
+}
+.calendar-box iframe {
+  display:block;
+  width:100%;
+  height:550px;
+  border:0;
+  border-radius:7px;
+  background:white;
+}
+@media(max-width:800px) {
+  .booking-layout {
+    grid-template-columns:1fr;
+  }
+  .booking-form {
+    padding:25px 20px;
+  }
+  .calendar-box iframe {
+    height:450px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="site-header">
+<a href="index.html" aria-label="DJ Tamwo home">
+<img class="site-logo" src="a_vibrant_high_gloss_graphic_logo_poster_on_blac.png" alt="DJ Tamwo logo">
+</a>
+
+<nav aria-label="Main navigation">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="music.html">Music</a>
+<a href="booking.html" aria-current="page">Booking</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<main>
+
+<section class="booking-hero">
+<h1>LET'S GET YOU BOOKED</h1>
+<p>
+Planning something special? Tell DJ Tamwo about your event and send a booking request to get started.
+</p>
+</section>
+
+<section class="dark-section">
+
+<div class="booking-heading">
+<h2>START YOUR BOOKING</h2>
+<p>Share a few details about your upcoming celebration.</p>
+</div>
+
+<div class="booking-layout">
+
+<aside class="booking-info">
+<h2>Before You Submit</h2>
+
+<p>
+Every great event starts with a plan. Provide your event information so DJ Tamwo can review your request and check availability.
+</p>
+
+<div class="info-line">
+<h3 style="color:#e4bd62;margin-bottom:10px">What Happens Next?</h3>
+<p>
+<strong>01.</strong> Submit your booking request.
+</p>
+<p>
+<strong>02.</strong> DJ Tamwo reviews your event details and availability.
+</p>
+<p>
+<strong>03.</strong> You'll be contacted about the request.
+</p>
+</div>
+
+<div class="info-line">
+<h3 style="color:#e4bd62;margin-bottom:10px">Have a Question?</h3>
+<p>
+Need more information before submitting? Visit the contact page.
+</p>
+<p style="margin-top:18px">
+<a class="button" href="contact.html">Contact DJ Tamwo</a>
+</p>
+</div>
+
+<div class="info-line">
+<p><strong style="color:#e4bd62">Important:</strong> Your date is not reserved until your booking has been reviewed and approved.</p>
+</div>
+</aside>
+
+<form class="booking-form"
+action="https://formsubmit.co/brandenkamwo@gmail.com"
+method="POST">
+
+<h2>Booking Request Form</h2>
+
+<input type="hidden" name="_subject" value="New DJ Tamwo Booking Request">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="true">
+
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+<label for="client-name">Your Name *</label>
+<input id="client-name" type="text" name="Client Name" placeholder="Enter your name" maxlength="100" autocomplete="name" required>
+
+<label for="client-email">Your Email *</label>
+<input id="client-email" type="email" name="email" placeholder="Enter your email" maxlength="150" autocomplete="email" required>
+
+<label for="event-type">Type of Event *</label>
+<select id="event-type" name="Event Type" required>
+<option value="">Choose an event</option>
+<option>Birthday Party</option>
+<option>Wedding</option>
+<option>School Event</option>
+<option>Private Celebration</option>
+<option>Other</option>
+</select>
+
+<label for="event-date">Event Date *</label>
+<input id="event-date" type="date" name="Event Date" required>
+
+<label for="event-location">Event City or Venue *</label>
+<input id="event-location" type="text" name="Event City or Venue" placeholder="Enter the city or venue" maxlength="150" required>
+
+<label for="guest-count">Estimated Number of Guests</label>
+<select id="guest-count" name="Estimated Guests">
+<option value="">Choose an estimate</option>
+<option>Under 50</option>
+<option>50–100</option>
+<option>101–200</option>
+<option>201–300</option>
+<option>More than 300</option>
+<option>Not sure yet</option>
+</select>
+
+<label for="music-requests">Music Requests & Additional Details</label>
+<textarea id="music-requests" name="Music Requests and Details" placeholder="Tell us about the event, music preferences, and anything else important." maxlength="2000"></textarea>
+
+<button type="submit" class="button">SEND BOOKING REQUEST</button>
+
+<p class="form-note">
+This is a booking request only, not a confirmed reservation. DJ Tamwo will review your details and contact you. Your date is not reserved until the booking is approved. FormSubmit email activation is still required before requests can be received.
+</p>
+
+</form>
+</div>
+
+<div class="calendar-section">
+<div class="calendar-heading">
+<h2>CHECK AVAILABILITY</h2>
+<p>View the calendar to see dates marked as busy. All bookings are subject to confirmation.</p>
+</div>
+
+<div class="calendar-box">
+<iframe
+src="https://calendar.google.com/calendar/embed?src=c_be3ac6d10702b5f1fcdaf8c5049f7a80f385c17e47e4e6172e819a365b14a4d7%40group.calendar.google.com&amp;ctz=America%2FNew_York"
+title="DJ Tamwo booking availability calendar"
+loading="lazy">
+</iframe>
+</div>
+</div>
+
+</section>
+</main>
+
+<footer>
+<p><strong>DJ TAMWO</strong></p>
+<p>Bringing Every Celebration to Life!</p>
+<p>© 2026 DJ Tamwo. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
