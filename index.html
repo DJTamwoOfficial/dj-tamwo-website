@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+<meta name="theme-color" content="#080b09">
 <title>DJ Tamwo | Bringing Every Celebration to Life!</title>
 
 <style>
@@ -14,7 +14,6 @@
   --green: #087443;
   --gold: #d9ad45;
   --light: #f5f0e5;
-  --red: #c93636;
 }
 
 * {
@@ -31,28 +30,33 @@ body {
   line-height: 1.6;
 }
 
+/* CENTERED HEADER AND LOGO */
+
 header {
-  background: rgba(5, 10, 7, 0.97);
-  border-bottom: 1px solid rgba(217,173,69,.45);
-  padding: 15px 6%;
+  background: #080b09;
+  border-bottom: 1px solid rgba(217,173,69,.5);
+  padding: 18px 6%;
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 15px;
+  justify-content: center;
+  gap: 14px;
 }
 
 .site-logo {
-  width: 100px;
-  height: 100px;
+  width: 145px;
+  height: 145px;
   object-fit: contain;
   display: block;
+  margin: auto;
 }
 
 nav {
   display: flex;
+  justify-content: center;
+  align-items: center;
   flex-wrap: wrap;
-  gap: 22px;
+  gap: 15px 25px;
 }
 
 nav a {
@@ -66,6 +70,8 @@ nav a:hover {
   color: var(--gold);
 }
 
+/* HERO */
+
 .hero {
   min-height: 620px;
   display: flex;
@@ -74,33 +80,38 @@ nav a:hover {
   text-align: center;
   padding: 70px 20px;
   background:
-    linear-gradient(rgba(0,0,0,.62), rgba(0,0,0,.78)),
-    url("DJ%20Tamwo_%20Bringing%20Celebrations%20to%20Life.png");
+    linear-gradient(rgba(0,0,0,.18), rgba(0,0,0,.45)),
+    url("https://raw.githubusercontent.com/DJTamwoOfficial/dj-tamwo-website/main/DJ%20Tamwo_%20Bringing%20Celebrations%20to%20Life.png");
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
+  border-bottom: 2px solid var(--gold);
 }
 
 .hero-content {
   max-width: 850px;
+  background: rgba(0,0,0,.38);
+  padding: 30px;
+  border-radius: 12px;
 }
 
 .hero h1 {
   font-size: clamp(42px, 7vw, 76px);
   color: var(--gold);
-  letter-spacing: 3px;
-  text-shadow: 0 3px 15px #000;
+  letter-spacing: 4px;
+  text-shadow: 0 3px 18px #000;
 }
 
 .hero p {
   font-size: clamp(19px, 3vw, 27px);
-  margin: 15px 0 30px;
+  margin: 15px 0 28px;
+  text-shadow: 0 2px 8px #000;
 }
 
 .hero-button,
 .submit-button {
   display: inline-block;
-  background: var(--gold);
+  background: linear-gradient(135deg, #e7cb75, #a98531);
   color: #111;
   padding: 14px 28px;
   border: none;
@@ -117,6 +128,8 @@ nav a:hover {
   color: white;
   transform: translateY(-3px);
 }
+
+/* GENERAL SECTIONS */
 
 section {
   padding: 75px 8%;
@@ -156,6 +169,8 @@ section {
   font-size: 30px;
 }
 
+/* SERVICE CARDS */
+
 .cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
@@ -165,10 +180,10 @@ section {
 }
 
 .card {
-  background: #151d18;
+  background: linear-gradient(145deg, #17251a, #0d140f);
   padding: 28px 22px;
   text-align: center;
-  border: 1px solid rgba(217,173,69,.35);
+  border: 1px solid rgba(217,173,69,.4);
   border-radius: 9px;
   transition: .3s;
 }
@@ -176,6 +191,7 @@ section {
 .card:hover {
   transform: translateY(-6px);
   border-color: var(--gold);
+  box-shadow: 0 8px 25px #0008;
 }
 
 .card h3 {
@@ -187,6 +203,10 @@ section {
   color: #ddd;
 }
 
+.why-section {
+  background: linear-gradient(120deg, #101713, #080b09);
+}
+
 .music-section {
   text-align: center;
   background: #101713;
@@ -196,11 +216,7 @@ section {
   margin-bottom: 25px;
 }
 
-.why-section {
-  background: linear-gradient(120deg, #101713, #080b09);
-}
-
-/* BOOKING FORM */
+/* BOOKING */
 
 .booking-section {
   background: linear-gradient(145deg, #101713, #080b09);
@@ -286,6 +302,8 @@ section {
   margin-top: 15px;
 }
 
+/* AVAILABILITY CALENDAR */
+
 .calendar-wrap {
   max-width: 1000px;
   margin: 45px auto 0;
@@ -305,6 +323,8 @@ section {
   background: white;
 }
 
+/* FOOTER */
+
 footer {
   background: #050806;
   border-top: 1px solid rgba(217,173,69,.4);
@@ -317,22 +337,36 @@ footer strong {
   color: var(--gold);
 }
 
+/* MOBILE */
+
 @media (max-width: 700px) {
-  header {
-    justify-content: center;
+  .site-logo {
+    width: 125px;
+    height: 125px;
   }
 
   nav {
-    justify-content: center;
-    gap: 14px;
+    gap: 12px 17px;
+  }
+
+  nav a {
+    font-size: 14px;
   }
 
   .hero {
     min-height: 500px;
   }
 
+  .hero-content {
+    padding: 20px 12px;
+  }
+
   section {
     padding: 55px 6%;
+  }
+
+  .section-title {
+    font-size: 29px;
   }
 
   .calendar-frame {
@@ -348,10 +382,10 @@ footer strong {
   <img
     class="site-logo"
     src="a_vibrant_high_gloss_graphic_logo_poster_on_blac.png"
-    alt="DJ Tamwo logo"
+    alt="DJ Tamwo official logo"
   >
 
-  <nav>
+  <nav aria-label="Main navigation">
     <a href="#home">Home</a>
     <a href="#about">About</a>
     <a href="#services">Services</a>
@@ -362,13 +396,19 @@ footer strong {
 
 <main>
 
+<!-- HOME -->
+
 <section class="hero" id="home">
   <div class="hero-content">
     <h1>DJ TAMWO</h1>
     <p>Bringing Every Celebration to Life!</p>
-    <a href="#booking" class="hero-button">Request a Booking</a>
+    <a href="#booking" class="hero-button">
+      Request a Booking
+    </a>
   </div>
 </section>
+
+<!-- ABOUT -->
 
 <section id="about">
   <h2 class="section-title">About DJ Tamwo</h2>
@@ -388,8 +428,11 @@ footer strong {
   </div>
 </section>
 
+<!-- CAMEROON ROOTS -->
+
 <section class="cameroon">
   <h2>Cameroon Roots. Global Sound.</h2>
+
   <p class="section-intro">
     Inspired by Cameroonian roots and a love for music from
     around the world, DJ Tamwo brings different sounds,
@@ -397,8 +440,11 @@ footer strong {
   </p>
 </section>
 
+<!-- SERVICES -->
+
 <section id="services">
-  <h2 class="section-title">Events & Services</h2>
+  <h2 class="section-title">Events &amp; Services</h2>
+
   <p class="section-intro">
     Whatever the celebration, DJ Tamwo is ready to help
     create an unforgettable atmosphere.
@@ -427,6 +473,8 @@ footer strong {
   </div>
 </section>
 
+<!-- WHY CHOOSE DJ TAMWO -->
+
 <section class="why-section">
   <h2 class="section-title">Why Choose DJ Tamwo?</h2>
 
@@ -439,8 +487,8 @@ footer strong {
     <div class="card">
       <h3>Own Equipment</h3>
       <p>
-        DJ Tamwo comes equipped with professional speakers,
-        a DJ controller, a laptop, and microphones.
+        Professional speakers, a DJ controller,
+        a laptop, and microphones.
       </p>
     </div>
 
@@ -456,8 +504,11 @@ footer strong {
   </div>
 </section>
 
+<!-- MUSIC -->
+
 <section class="music-section" id="music">
-  <h2 class="section-title">Music & Mixes</h2>
+  <h2 class="section-title">Music &amp; Mixes</h2>
+
   <p>
     Discover DJ Tamwo’s music, mixes, and latest videos.
   </p>
@@ -466,11 +517,13 @@ footer strong {
     class="hero-button"
     href="https://www.youtube.com/@DEEJAYTAMWO237"
     target="_blank"
-    rel="noopener"
+    rel="noopener noreferrer"
   >
     Visit My YouTube Channel
   </a>
 </section>
+
+<!-- BOOKING -->
 
 <section class="booking-section" id="booking">
   <h2 class="section-title">Book DJ Tamwo</h2>
@@ -500,7 +553,9 @@ footer strong {
 
       <div class="contact-item">
         <strong>Phone:</strong><br>
-        <a href="tel:+18562420489">(856) 242-0489</a>
+        <a href="tel:+18562420489">
+          (856) 242-0489
+        </a>
       </div>
 
       <div class="contact-item">
@@ -508,7 +563,7 @@ footer strong {
         <a
           href="https://wa.me/18562420489"
           target="_blank"
-          rel="noopener"
+          rel="noopener noreferrer"
         >
           Message DJ Tamwo on WhatsApp
         </a>
@@ -608,7 +663,10 @@ footer strong {
         <option>Not sure yet</option>
       </select>
 
-      <label for="music-requests">Music Requests & Additional Details</label>
+      <label for="music-requests">
+        Music Requests &amp; Additional Details
+      </label>
+
       <textarea
         id="music-requests"
         name="Music Requests and Details"
@@ -629,6 +687,8 @@ footer strong {
 
   </div>
 
+  <!-- AVAILABILITY CALENDAR -->
+
   <div class="calendar-wrap">
     <h3>Booking Availability</h3>
 
@@ -639,14 +699,17 @@ footer strong {
 
     <iframe
       class="calendar-frame"
-      src="https://calendar.google.com/calendar/embed?src=c_be3ac6d10702b5f1fcdaf8c5049f7a80f385c17e47e4e6172e819a365b14a4d7%40group.calendar.google.com&ctz=America%2FNew_York"
+      src="https://calendar.google.com/calendar/embed?src=c_be3ac6d10702b5f1fcdaf8c5049f7a80f385c17e47e4e6172e819a365b14a4d7%40group.calendar.google.com&amp;ctz=America%2FNew_York"
       title="DJ Tamwo booking availability calendar"
       loading="lazy"
     ></iframe>
   </div>
+
 </section>
 
 </main>
+
+<!-- FOOTER -->
 
 <footer>
   <p><strong>DJ TAMWO</strong></p>
