@@ -1,1 +1,250 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Services | DJ Tamwo</title><link rel="stylesheet" href="styles.css"></head><body><header class="site-header"><a href="index.html" aria-label="DJ Tamwo home"><img class="site-logo" src="a_vibrant_high_gloss_graphic_logo_poster_on_blac.png" alt="DJ Tamwo logo"></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html" aria-current="page">Services</a><a href="music.html">Music</a><a href="booking.html">Booking</a><a href="contact.html">Contact</a></nav></header><main><section class="page-hero"><h1>Events & Services</h1><p>Music, energy, and entertainment for your special occasion.</p></section><section><div class="cards"><article class="card"><h2>Parties</h2><p>Bring energy and music to your next celebration.</p></article><article class="card"><h2>Weddings</h2><p>Music for memorable moments and special celebrations.</p></article><article class="card"><h2>School Events</h2><p>Music and entertainment for school celebrations.</p></article><article class="card"><h2>Private Celebrations</h2><p>Personalized music for your special occasion.</p></article></div></section><section class="dark-section"><div class="content"><h2 class="section-title">Why Choose DJ Tamwo?</h2><div class="cards"><article class="card"><h3>All Genres, All Vibes</h3><p>Music that adapts to the crowd and the occasion.</p></article><article class="card"><h3>Own Equipment</h3><p>Professional speakers, a DJ controller, a laptop, and microphones.</p></article><article class="card"><h3>Crowd-Focused</h3><p>Focused on keeping guests entertained and engaged.</p></article><article class="card"><h3>Travel Available</h3><p>Available to travel to neighboring states.</p></article></div><p style="text-align:center;margin-top:32px"><a class="button" href="booking.html">Request a Booking</a></p></div></section></main><footer><p><strong>DJ TAMWO</strong></p><p>Bringing Every Celebration to Life!</p><p>© 2026 DJ Tamwo. All rights reserved.</p></footer></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore DJ Tamwo's DJ services for parties, weddings, school events and private celebrations.">
+<title>Services | DJ Tamwo</title>
+<link rel="stylesheet" href="styles.css">
+
+<style>
+.services-hero {
+  min-height:390px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:65px 20px;
+  background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.8)),
+    url("./DJ%20Tamwo_%20Bringing%20Celebrations%20to%20Life.png") center/cover no-repeat;
+  border-bottom:1px solid #b9954b;
+}
+.services-hero h1 {
+  font-family:'Cinzel',serif;
+  color:#e4bd62;
+  font-size:clamp(38px,7vw,68px);
+  letter-spacing:3px;
+}
+.services-hero p {
+  color:white;
+  font-size:17px;
+  margin-top:12px;
+}
+.services-intro {
+  max-width:780px;
+  text-align:center;
+  margin:0 auto 45px;
+  color:#c3c9c2;
+}
+.service-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:25px;
+  max-width:1150px;
+  margin:auto;
+}
+.service-card {
+  position:relative;
+  overflow:hidden;
+  min-height:245px;
+  padding:38px 25px;
+  text-align:center;
+  background:linear-gradient(145deg,#17241b,#080d09);
+  border:1px solid rgba(228,189,98,.35);
+  border-radius:13px;
+  transition:.3s ease;
+}
+.service-card::before {
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:4px;
+  background:linear-gradient(90deg,#087443,#e4bd62,#c93636);
+}
+.service-card:hover {
+  transform:translateY(-8px);
+  border-color:#e4bd62;
+  box-shadow:0 15px 35px rgba(0,0,0,.4);
+}
+.service-card h2 {
+  color:#e4bd62;
+  font-family:'Cinzel',serif;
+  font-size:23px;
+  margin:20px 0 14px;
+}
+.service-card p {
+  color:#c3c9c2;
+  font-size:14px;
+}
+.service-number {
+  color:#e4bd62;
+  font-size:13px;
+  letter-spacing:4px;
+  font-weight:800;
+}
+.why-section {
+  background:linear-gradient(135deg,#101a13,#050806);
+  border-block:1px solid rgba(228,189,98,.2);
+}
+.why-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:20px;
+  max-width:1100px;
+  margin:35px auto 0;
+}
+.why-card {
+  padding:28px 22px;
+  text-align:center;
+  border:1px solid rgba(228,189,98,.25);
+  border-radius:10px;
+  background:#101a13;
+}
+.why-card h3 {
+  color:#e4bd62;
+  font-family:'Cinzel',serif;
+  margin-bottom:12px;
+}
+.why-card p {
+  color:#c3c9c2;
+  font-size:14px;
+}
+.booking-cta {
+  text-align:center;
+  background:linear-gradient(110deg,#07130b,#16452a,#07130b);
+  border:1px solid rgba(228,189,98,.4);
+  border-radius:15px;
+  padding:55px 25px;
+  max-width:1050px;
+  margin:auto;
+}
+.booking-cta h2 {
+  font-family:'Cinzel',serif;
+  color:#e4bd62;
+  font-size:clamp(27px,4vw,38px);
+  margin-bottom:15px;
+}
+.booking-cta p {
+  color:#e0e5df;
+  margin-bottom:25px;
+}
+</style>
+</head>
+
+<body>
+
+<header class="site-header">
+<a href="index.html" aria-label="DJ Tamwo home">
+<img class="site-logo" src="a_vibrant_high_gloss_graphic_logo_poster_on_blac.png" alt="DJ Tamwo logo">
+</a>
+
+<nav aria-label="Main navigation">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html" aria-current="page">Services</a>
+<a href="music.html">Music</a>
+<a href="booking.html">Booking</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<main>
+
+<section class="services-hero">
+<h1>EVENTS & SERVICES</h1>
+<p>Every Event Deserves Its Own Soundtrack.</p>
+</section>
+
+<section>
+<div class="content">
+<h2 class="section-title">What DJ Tamwo Offers</h2>
+<p class="services-intro">
+From intimate celebrations to exciting events, DJ Tamwo brings music, energy, and entertainment to occasions worth remembering.
+</p>
+</div>
+
+<div class="service-grid">
+
+<article class="service-card">
+<span class="service-number">01 / CELEBRATE</span>
+<h2>Parties</h2>
+<p>Bring energy and music to your next celebration with a mix that keeps the atmosphere alive.</p>
+</article>
+
+<article class="service-card">
+<span class="service-number">02 / TOGETHER</span>
+<h2>Weddings</h2>
+<p>Music for memorable moments, special celebrations, and unforgettable memories.</p>
+</article>
+
+<article class="service-card">
+<span class="service-number">03 / SCHOOL</span>
+<h2>School Events</h2>
+<p>Music and entertainment for school celebrations and special occasions.</p>
+</article>
+
+<article class="service-card">
+<span class="service-number">04 / PERSONAL</span>
+<h2>Private Celebrations</h2>
+<p>Personalized music for your special occasion, tailored to the atmosphere you want.</p>
+</article>
+
+</div>
+</section>
+
+<section class="why-section">
+<div class="content">
+<h2 class="section-title">THE DJ TAMWO EXPERIENCE</h2>
+<p class="section-intro">
+More than music. It's about creating the right atmosphere for every celebration.
+</p>
+</div>
+
+<div class="why-grid">
+
+<div class="why-card">
+<h3>All Genres, All Vibes</h3>
+<p>Music that adapts to the crowd and the occasion.</p>
+</div>
+
+<div class="why-card">
+<h3>Professional Equipment</h3>
+<p>Speakers, a DJ controller, a laptop, and microphones.</p>
+</div>
+
+<div class="why-card">
+<h3>Crowd-Focused</h3>
+<p>Focused on keeping guests entertained and engaged.</p>
+</div>
+
+<div class="why-card">
+<h3>Travel Available</h3>
+<p>Available to travel to neighboring states.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<div class="booking-cta">
+<h2>LET'S MAKE YOUR EVENT UNFORGETTABLE</h2>
+<p>Have a celebration coming up? Let's bring the music and energy.</p>
+<a class="button" href="booking.html">Request a Booking</a>
+</div>
+</section>
+
+</main>
+
+<footer>
+<p><strong>DJ TAMWO</strong></p>
+<p>Bringing Every Celebration to Life!</p>
+<p>© 2026 DJ Tamwo. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
