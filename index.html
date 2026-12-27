@@ -1,90 +1,273 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>DJ Tamwo | Bringing Every Celebration to Life!</title>
+
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:#090d0b;color:#fff;font-family:Arial,sans-serif;line-height:1.6}
-header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;background:#080b09;border-bottom:1px solid #b99a45}
-.logo{color:#d7b65b;font-size:25px;font-weight:bold}
-nav a{color:#fff;text-decoration:none;margin:0 10px}
-.hero{text-align:center;padding:120px 20px;background:linear-gradient(135deg,#101b14,#080b09 65%,#33280d)}
-.hero h1{font-size:clamp(42px,8vw,76px);color:#e1c36b}
-.hero h2{font-size:22px;margin:15px}
-.hero p{max-width:650px;margin:20px auto}
-.btn{display:inline-block;background:#c6a64f;color:#090d0b;padding:13px 25px;border-radius:5px;text-decoration:none;font-weight:bold;margin-top:15px}
-section{padding:65px 9%;text-align:center}
-section h2{color:#dfbf62;font-size:32px;margin-bottom:20px}
-section p{max-width:750px;margin:auto}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px;margin-top:30px}
-.card{background:#142019;border:1px solid #8c753d;padding:25px;border-radius:10px}
-footer{text-align:center;padding:30px;background:#050706;border-top:1px solid #8c753d}
-a{color:#dfbf62}
-@media(max-width:700px){header{flex-direction:column;gap:12px}nav a{margin:5px;font-size:13px}}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #080d09;
+  color: #f5f2e9;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+header {
+  background: #080b09;
+  border-bottom: 1px solid #b99a45;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  color: #e1c36b;
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  transition: .3s;
+}
+
+nav a:hover {
+  color: #e1c36b;
+}
+
+.hero {
+  min-height: 570px;
+  padding: 120px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background:
+    radial-gradient(ellipse at center, #28402b 0%, transparent 60%),
+    repeating-linear-gradient(45deg, #111b13 0px, #111b13 2px, #0a100c 2px, #0a100c 14px);
+  border-bottom: 2px solid #b99a45;
+}
+
+.hero h1 {
+  color: #e5c76d;
+  font-size: clamp(48px, 9vw, 85px);
+  letter-spacing: 6px;
+  text-shadow: 0 0 25px #b99a4560;
+}
+
+.hero h2 {
+  font-size: 23px;
+  margin: 15px 0;
+}
+
+.hero p {
+  max-width: 680px;
+  color: #ddd8c9;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 30px;
+  background: linear-gradient(135deg, #e7cb75, #a98531);
+  color: #090d09;
+  text-decoration: none;
+  font-weight: bold;
+  letter-spacing: 1px;
+  border-radius: 4px;
+  transition: .3s;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 22px #d4b45a80;
+}
+
+section {
+  padding: 85px 8%;
+  text-align: center;
+}
+
+section h2 {
+  color: #e1c36b;
+  font-size: 34px;
+  margin-bottom: 22px;
+  letter-spacing: 1px;
+}
+
+section p {
+  max-width: 780px;
+  margin: auto;
+  color: #d4d5ce;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.card {
+  background: linear-gradient(145deg, #17251a, #0d140f);
+  border: 1px solid #806b37;
+  padding: 32px 22px;
+  border-radius: 8px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: #e1c36b;
+  box-shadow: 0 8px 25px #0008;
+}
+
+.card h3 {
+  color: #e1c36b;
+  margin-bottom: 12px;
+}
+
+#about {
+  background: #0d130e;
+}
+
+#music {
+  background: #101a12;
+}
+
+#booking {
+  background: #0d130e;
+}
+
+footer {
+  background: #050806;
+  border-top: 2px solid #a98a42;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+footer h3 {
+  color: #e1c36b;
+  letter-spacing: 3px;
+}
+
+footer p {
+  color: #aaa;
+  margin-top: 8px;
+}
+
+@media(max-width: 650px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  .hero {
+    padding: 90px 20px;
+  }
+}
 </style>
 </head>
+
 <body>
+
 <header>
-<div class="logo">🇨🇲 DEEJAY TAMWO</div>
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#services">Services</a>
-<a href="#music">Music</a>
-<a href="#booking">Booking</a>
-</nav>
+  <div class="logo">🇨🇲 DEEJAY TAMWO</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#music">Music</a>
+    <a href="#booking">Booking</a>
+  </nav>
 </header>
 
 <div class="hero" id="home">
-<h1>DJ TAMWO</h1>
-<h2>Bringing Every Celebration to Life!</h2>
-<p>Music meets unforgettable moments. From parties and weddings to school events and private celebrations, we bring the perfect mix of sounds, energy, and entertainment.</p>
-<a class="btn" href="#booking">BOOK DJ TAMWO</a>
+  <h1>DJ TAMWO</h1>
+  <h2>Bringing Every Celebration to Life!</h2>
+  <p>Music meets unforgettable moments. From parties and weddings to school events and private celebrations, we bring the perfect mix of sounds, energy, and entertainment.</p>
+  <a class="btn" href="#booking">BOOK DJ TAMWO</a>
 </div>
 
 <section id="about">
-<h2>Cameroon Roots. Global Sound.</h2>
-<p>DJ Tamwo's journey behind the decks began around 2022 at a family celebration. What started as a special occasion grew into a passion for music, mixing, and entertaining people. Today, DJ Tamwo brings music and energy to parties, school events, weddings, and more.</p>
+  <h2>Cameroon Roots. Global Sound.</h2>
+  <p>DJ Tamwo's journey behind the decks began around 2022 at a family celebration. What started as a special occasion grew into a passion for music, mixing, and entertaining people. Today, DJ Tamwo brings music and energy to parties, school events, weddings, and more.</p>
 </section>
 
 <section id="services">
-<h2>Events We Bring to Life</h2>
-<div class="cards">
-<div class="card"><h3>Parties</h3><p>Music and energy for unforgettable celebrations.</p></div>
-<div class="card"><h3>Weddings</h3><p>Soundtracks for special moments.</p></div>
-<div class="card"><h3>School Events</h3><p>Music to bring the crowd together.</p></div>
-<div class="card"><h3>Private Celebrations</h3><p>Entertainment for your special occasion.</p></div>
-</div>
+  <h2>Events We Bring to Life</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Parties</h3>
+      <p>Music and energy for unforgettable celebrations.</p>
+    </div>
+    <div class="card">
+      <h3>Weddings</h3>
+      <p>Soundtracks for special moments.</p>
+    </div>
+    <div class="card">
+      <h3>School Events</h3>
+      <p>Music to bring the crowd together.</p>
+    </div>
+    <div class="card">
+      <h3>Private Celebrations</h3>
+      <p>Entertainment for your special occasion.</p>
+    </div>
+  </div>
 </section>
 
 <section>
-<h2>Why Choose DJ Tamwo?</h2>
-<div class="cards">
-<div class="card">All genres and all vibes</div>
-<div class="card">Crowd-focused music</div>
-<div class="card">Professional speakers and DJ equipment</div>
-<div class="card">Travel available</div>
-</div>
+  <h2>Why Choose DJ Tamwo?</h2>
+  <div class="cards">
+    <div class="card">All genres and all vibes</div>
+    <div class="card">Crowd-focused music</div>
+    <div class="card">Professional speakers and DJ equipment</div>
+    <div class="card">Travel available</div>
+  </div>
 </section>
 
 <section id="music">
-<h2>Listen to the Mix</h2>
-<p>Explore DJ Tamwo's music and mixes on YouTube.</p>
-<a class="btn" href="https://www.youtube.com/@DEEJAYTAMWO237" target="_blank" rel="noopener">VISIT YOUTUBE</a>
+  <h2>Listen to the Mix</h2>
+  <p>Explore DJ Tamwo's music and mixes on YouTube.</p>
+  <a class="btn" href="https://www.youtube.com/@DEEJAYTAMWO237" target="_blank" rel="noopener">VISIT YOUTUBE</a>
 </section>
 
 <section id="booking">
-<h2>Book DJ Tamwo</h2>
-<p>Interested in having DJ Tamwo at your event? Reach out to discuss your date and event details.</p>
-<p>Booking requests are subject to availability and confirmation.</p>
+  <h2>Book DJ Tamwo</h2>
+  <p>Interested in having DJ Tamwo at your event? Reach out to discuss your date and event details.</p>
+  <p>Booking requests are subject to availability and confirmation.</p>
 </section>
 
 <footer>
-<h3>🇨🇲 DEEJAY TAMWO</h3>
-<p>Bringing Every Celebration to Life!</p>
-<p>© 2026 DJ Tamwo. All rights reserved.</p>
+  <h3>🇨🇲 DEEJAY TAMWO</h3>
+  <p>Bringing Every Celebration to Life!</p>
+  <p>© 2026 DJ Tamwo. All rights reserved.</p>
 </footer>
+
 </body>
 </html>
