@@ -1,24 +1,417 @@
-:root{--black:#080b09;--dark:#101713;--green:#087443;--gold:#d9ad45;--light:#f5f0e5;--red:#c93636}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Arial,Helvetica,sans-serif;background:var(--black);color:var(--light);line-height:1.65}
-a{color:inherit}
-.site-header{background:rgba(5,10,7,.98);border-bottom:1px solid rgba(217,173,69,.45);padding:14px 5%;display:flex;flex-direction:column;align-items:center;gap:12px;position:relative;z-index:5}
-.site-logo{width:112px;height:112px;object-fit:contain;display:block}
-nav{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px 24px}
-nav a{text-decoration:none;font-weight:700;color:var(--light);padding:6px 2px;border-bottom:2px solid transparent;transition:.2s}
-nav a:hover,nav a[aria-current=page]{color:var(--gold);border-color:var(--gold)}
-.hero{min-height:620px;display:flex;align-items:center;justify-content:center;text-align:center;padding:70px 20px;background:linear-gradient(rgba(0,0,0,.58),rgba(0,0,0,.78)),url('DJ%20Tamwo_%20Bringing%20Celebrations%20to%20Life.png') center/cover no-repeat}
-.hero-content{max-width:850px}.hero h1{font-size:clamp(42px,7vw,76px);color:var(--gold);letter-spacing:3px;text-shadow:0 3px 15px #000}.hero p{font-size:clamp(19px,3vw,27px);margin:15px 0 30px}
-.page-hero{text-align:center;padding:76px 20px 60px;background:linear-gradient(120deg,#101713,#17241b);border-bottom:1px solid rgba(217,173,69,.25)}
-.page-hero h1{color:var(--gold);font-size:clamp(34px,5vw,52px);margin-bottom:10px}
-.page-hero p{max-width:780px;margin:auto;color:#ddd}
-main section{padding:65px 8%}.content{max-width:1050px;margin:auto}.section-title{color:var(--gold);text-align:center;font-size:32px;margin-bottom:24px}.section-intro{max-width:800px;margin:0 auto 32px;text-align:center;color:#ddd}
-.about-content{max-width:900px;margin:auto;text-align:center;font-size:18px}.cameroon{background:linear-gradient(120deg,#101713,#17241b);border-block:1px solid rgba(217,173,69,.25);text-align:center}.cameroon h2{color:var(--gold);font-size:30px;margin-bottom:12px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px;max-width:1100px;margin:auto}.card{background:#151d18;padding:28px 22px;text-align:center;border:1px solid rgba(217,173,69,.35);border-radius:9px;transition:.25s}.card:hover{transform:translateY(-5px);border-color:var(--gold)}.card h2,.card h3{color:var(--gold);margin-bottom:10px}.card p{color:#ddd}
-.dark-section{background:linear-gradient(120deg,#101713,#080b09)}.music-panel,.info-panel,.form-panel{background:#151d18;border:1px solid rgba(217,173,69,.4);border-radius:10px;padding:28px}.music-panel{text-align:center;max-width:850px;margin:auto}.button{display:inline-block;background:var(--gold);color:#111;padding:13px 26px;border:0;border-radius:5px;font-weight:700;text-decoration:none;cursor:pointer;transition:.2s}.button:hover{background:var(--green);color:#fff;transform:translateY(-2px)}
-.booking-layout{max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px;align-items:start}.info-panel h2,.form-panel h2{color:var(--gold);margin-bottom:14px}.contact-item{margin:17px 0;overflow-wrap:anywhere}.contact-item a{color:var(--gold);text-decoration:none}.contact-item a:hover{text-decoration:underline}
-.form-panel label{display:block;margin:14px 0 6px;font-weight:700}.form-panel input,.form-panel select,.form-panel textarea{width:100%;padding:12px;background:#080b09;color:white;border:1px solid #526154;border-radius:5px;font:inherit}.form-panel input:focus,.form-panel select:focus,.form-panel textarea:focus{outline:2px solid var(--gold);border-color:var(--gold)}.form-panel textarea{min-height:120px;resize:vertical}.form-panel .button{width:100%;margin-top:20px;font-size:16px}.form-note{color:#ccc;font-size:13px;margin-top:14px}.calendar-wrap{max-width:1000px;margin:45px auto 0;text-align:center}.calendar-wrap h2{color:var(--gold);margin-bottom:12px}.calendar-frame{width:100%;height:450px;border:1px solid rgba(217,173,69,.4);border-radius:8px;background:white}
-.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;max-width:1000px;margin:auto}.contact-card{background:#151d18;border:1px solid rgba(217,173,69,.35);border-radius:9px;padding:25px;text-align:center}.contact-card h2{color:var(--gold);font-size:21px;margin-bottom:10px}.contact-card a{color:var(--gold);overflow-wrap:anywhere}
-footer{background:#050806;border-top:1px solid rgba(217,173,69,.4);text-align:center;padding:28px 15px;color:#bbb}footer strong{color:var(--gold)}
-@media(max-width:700px){.site-logo{width:94px;height:94px}nav{gap:8px 15px}.hero{min-height:500px}main section{padding:52px 6%}.calendar-frame{height:390px}}
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --black: #050806;
+  --dark: #0b120e;
+  --panel: #111c15;
+  --green: #087443;
+  --gold: #e4bd62;
+  --light: #f7f3e9;
+  --muted: #c3c9c2;
+  --red: #c93636;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Montserrat', Arial, sans-serif;
+  background:
+    radial-gradient(ellipse at 50% 0%, #14271b 0%, transparent 55%),
+    var(--black);
+  color: var(--light);
+  line-height: 1.7;
+}
+
+a {
+  color: inherit;
+}
+
+.site-header {
+  background: rgba(4, 8, 5, .97);
+  border-bottom: 1px solid rgba(228, 189, 98, .5);
+  padding: 18px 5%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  position: relative;
+  z-index: 10;
+}
+
+.site-logo {
+  width: 112px;
+  height: 112px;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 0 14px rgba(228,189,98,.18));
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 30px;
+}
+
+nav a {
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--light);
+  padding: 8px 2px;
+  border-bottom: 2px solid transparent;
+  transition: .25s;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  color: var(--gold);
+  border-color: var(--gold);
+}
+
+.page-hero {
+  text-align: center;
+  padding: 110px 20px 95px;
+  background:
+    linear-gradient(120deg, rgba(0,0,0,.88), rgba(8,40,23,.8)),
+    radial-gradient(circle at center, #1c5031, #080b09 75%);
+  border-bottom: 1px solid rgba(228,189,98,.25);
+}
+
+.page-hero h1 {
+  font-family: 'Cinzel', serif;
+  color: var(--gold);
+  font-size: clamp(38px, 6vw, 65px);
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+  text-shadow: 0 5px 25px #000;
+}
+
+.page-hero p {
+  max-width: 760px;
+  margin: auto;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+main section {
+  padding: 85px 8%;
+}
+
+.content {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.section-title {
+  font-family: 'Cinzel', serif;
+  color: var(--gold);
+  text-align: center;
+  font-size: clamp(27px, 4vw, 38px);
+  margin-bottom: 30px;
+}
+
+.section-intro {
+  max-width: 800px;
+  margin: 0 auto 38px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.about-content {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+  font-size: 18px;
+  color: var(--muted);
+}
+
+.cameroon {
+  background:
+    linear-gradient(110deg, rgba(4,8,5,.95), rgba(12,48,27,.85)),
+    repeating-linear-gradient(45deg, transparent 0 25px, rgba(228,189,98,.04) 25px 26px);
+  border-block: 1px solid rgba(228,189,98,.3);
+  text-align: center;
+}
+
+.cameroon h2 {
+  font-family: 'Cinzel', serif;
+  color: var(--gold);
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.dark-section {
+  background: linear-gradient(140deg, #101a13, #050806);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  max-width: 1150px;
+  margin: auto;
+}
+
+.card {
+  background: linear-gradient(145deg, #17241b, #0b100d);
+  padding: 35px 26px;
+  text-align: center;
+  border: 1px solid rgba(228,189,98,.28);
+  border-radius: 12px;
+  transition: .3s ease;
+  box-shadow: 0 12px 35px rgba(0,0,0,.2);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  border-color: var(--gold);
+  box-shadow: 0 15px 35px rgba(0,0,0,.4);
+}
+
+.card h2,
+.card h3 {
+  font-family: 'Cinzel', serif;
+  color: var(--gold);
+  margin-bottom: 14px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.music-panel,
+.info-panel,
+.form-panel {
+  background: linear-gradient(145deg, #17241b, #0b100d);
+  border: 1px solid rgba(228,189,98,.35);
+  border-radius: 14px;
+  padding: 35px;
+  box-shadow: 0 15px 40px rgba(0,0,0,.25);
+}
+
+.music-panel {
+  text-align: center;
+  max-width: 850px;
+  margin: auto;
+}
+
+.music-panel p,
+.info-panel p {
+  color: var(--muted);
+}
+
+.button {
+  display: inline-block;
+  background: linear-gradient(135deg, #f0d38b, #c99a3e);
+  color: #10120e;
+  padding: 15px 30px;
+  border: 1px solid #f5d991;
+  border-radius: 5px;
+  font-weight: 800;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: .25s;
+}
+
+.button:hover {
+  background: var(--green);
+  border-color: var(--green);
+  color: white;
+  transform: translateY(-3px);
+}
+
+.booking-layout {
+  max-width: 1150px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.info-panel h2,
+.form-panel h2 {
+  font-family: 'Cinzel', serif;
+  color: var(--gold);
+  margin-bottom: 18px;
+}
+
+.form-panel label {
+  display: block;
+  margin: 16px 0 7px;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.form-panel input,
+.form-panel select,
+.form-panel textarea {
+  width: 100%;
+  padding: 14px;
+  background: #070b08;
+  color: white;
+  border: 1px solid #526154;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.form-panel input:focus,
+.form-panel select:focus,
+.form-panel textarea:focus {
+  outline: 2px solid var(--gold);
+  border-color: var(--gold);
+}
+
+.form-panel textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.form-panel .button {
+  width: 100%;
+  margin-top: 22px;
+}
+
+.form-note {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 16px;
+}
+
+.calendar-wrap {
+  max-width: 1050px;
+  margin: 55px auto 0;
+  text-align: center;
+}
+
+.calendar-wrap h2 {
+  font-family: 'Cinzel', serif;
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+
+.calendar-frame {
+  width: 100%;
+  height: 450px;
+  border: 1px solid rgba(228,189,98,.45);
+  border-radius: 10px;
+  background: white;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.contact-card {
+  background: linear-gradient(145deg, #17241b, #0b100d);
+  border: 1px solid rgba(228,189,98,.3);
+  border-radius: 12px;
+  padding: 32px 22px;
+  text-align: center;
+  transition: .3s;
+}
+
+.contact-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--gold);
+}
+
+.contact-card h2 {
+  font-family: 'Cinzel', serif;
+  color: var(--gold);
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.contact-card a {
+  color: var(--light);
+  overflow-wrap: anywhere;
+  transition: .2s;
+}
+
+.contact-card a:hover {
+  color: var(--gold);
+}
+
+footer {
+  background: #030504;
+  border-top: 1px solid rgba(228,189,98,.4);
+  text-align: center;
+  padding: 38px 15px;
+  color: #aeb6ae;
+  font-size: 13px;
+}
+
+footer strong {
+  font-family: 'Cinzel', serif;
+  color: var(--gold);
+  font-size: 20px;
+  letter-spacing: 3px;
+}
+
+@media (max-width: 750px) {
+  .site-logo {
+    width: 95px;
+    height: 95px;
+  }
+
+  nav {
+    gap: 8px 15px;
+  }
+
+  nav a {
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+
+  .page-hero {
+    padding: 75px 18px;
+  }
+
+  main section {
+    padding: 55px 6%;
+  }
+
+  .booking-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .music-panel,
+  .info-panel,
+  .form-panel {
+    padding: 24px;
+  }
+
+  .calendar-frame {
+    height: 390px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
