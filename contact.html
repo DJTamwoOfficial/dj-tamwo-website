@@ -1,1 +1,223 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Contact | DJ Tamwo</title><link rel="stylesheet" href="styles.css"></head><body><header class="site-header"><a href="index.html" aria-label="DJ Tamwo home"><img class="site-logo" src="a_vibrant_high_gloss_graphic_logo_poster_on_blac.png" alt="DJ Tamwo logo"></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="music.html">Music</a><a href="booking.html">Booking</a><a href="contact.html" aria-current="page">Contact</a></nav></header><main><section class="page-hero"><h1>Contact DJ Tamwo</h1><p>Have a question or want to discuss an event? Get in touch.</p></section><section><div class="contact-grid"><article class="contact-card"><h2>Email</h2><p><a href="mailto:brandenkamwo@gmail.com">brandenkamwo@gmail.com</a></p></article><article class="contact-card"><h2>Phone</h2><p><a href="tel:+18562420489">(856) 242-0489</a></p></article><article class="contact-card"><h2>WhatsApp</h2><p><a href="https://wa.me/18562420489" target="_blank" rel="noopener noreferrer">Message DJ Tamwo on WhatsApp</a></p></article><article class="contact-card"><h2>Booking Requests</h2><p>Ready to plan your event?</p><p style="margin-top:14px"><a class="button" href="booking.html">Go to Booking</a></p></article></div></section></main><footer><p><strong>DJ TAMWO</strong></p><p>Bringing Every Celebration to Life!</p><p>© 2026 DJ Tamwo. All rights reserved.</p></footer></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Contact DJ Tamwo about events, music, and booking inquiries.">
+<title>Contact | DJ Tamwo</title>
+<link rel="stylesheet" href="styles.css">
+
+<style>
+.contact-hero {
+  min-height:360px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:60px 20px;
+  background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.83)),
+    url("./DJ%20Tamwo_%20Bringing%20Celebrations%20to%20Life.png") center/cover no-repeat;
+  border-bottom:1px solid #b9954b;
+}
+.contact-hero h1 {
+  color:#e4bd62;
+  font-family:'Cinzel',serif;
+  font-size:clamp(38px,7vw,65px);
+  letter-spacing:3px;
+}
+.contact-hero p {
+  color:white;
+  margin-top:14px;
+  line-height:1.8;
+}
+.contact-intro {
+  text-align:center;
+  max-width:700px;
+  margin:0 auto 40px;
+}
+.contact-intro p {
+  color:#c3c9c2;
+  line-height:1.8;
+}
+.contact-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:23px;
+  max-width:1100px;
+  margin:auto;
+}
+.contact-card {
+  position:relative;
+  overflow:hidden;
+  padding:35px 22px;
+  text-align:center;
+  background:linear-gradient(145deg,#17251b,#080d09);
+  border:1px solid rgba(228,189,98,.35);
+  border-radius:13px;
+  transition:.3s ease;
+}
+.contact-card::before {
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:4px;
+  background:linear-gradient(90deg,#087443,#e4bd62,#c93636);
+}
+.contact-card:hover {
+  transform:translateY(-7px);
+  border-color:#e4bd62;
+  box-shadow:0 14px 30px rgba(0,0,0,.35);
+}
+.contact-icon {
+  width:65px;
+  height:65px;
+  margin:0 auto 20px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border:1px solid #b9954b;
+  border-radius:50%;
+  color:#e4bd62;
+  font-size:27px;
+  background:#0b120d;
+}
+.contact-card h2 {
+  color:#e4bd62;
+  font-family:'Cinzel',serif;
+  font-size:21px;
+  margin-bottom:13px;
+}
+.contact-card p {
+  color:#c3c9c2;
+  font-size:14px;
+  line-height:1.8;
+  overflow-wrap:anywhere;
+}
+.contact-card a:not(.button) {
+  color:#f0d58f;
+  text-decoration:none;
+}
+.contact-card a:not(.button):hover {
+  color:white;
+  text-decoration:underline;
+}
+.contact-bottom {
+  max-width:1000px;
+  margin:65px auto 0;
+  padding:50px 25px;
+  text-align:center;
+  background:linear-gradient(110deg,#07130b,#16452a,#07130b);
+  border:1px solid rgba(228,189,98,.4);
+  border-radius:15px;
+}
+.contact-bottom h2 {
+  color:#e4bd62;
+  font-family:'Cinzel',serif;
+  font-size:clamp(26px,4vw,36px);
+  margin-bottom:14px;
+}
+.contact-bottom p {
+  color:#e0e5df;
+  margin-bottom:25px;
+}
+</style>
+</head>
+
+<body>
+
+<header class="site-header">
+<a href="index.html" aria-label="DJ Tamwo home">
+<img class="site-logo" src="a_vibrant_high_gloss_graphic_logo_poster_on_blac.png" alt="DJ Tamwo logo">
+</a>
+
+<nav aria-label="Main navigation">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="music.html">Music</a>
+<a href="booking.html">Booking</a>
+<a href="contact.html" aria-current="page">Contact</a>
+</nav>
+</header>
+
+<main>
+
+<section class="contact-hero">
+<h1>GET IN TOUCH</h1>
+<p>Questions, event inquiries, or booking requests? Let's connect.</p>
+</section>
+
+<section>
+<div class="content">
+
+<div class="contact-intro">
+<h2 class="section-title">CONNECT WITH DJ TAMWO</h2>
+<p>
+Whether you're planning a celebration or simply have a question, choose the contact method that works best for you.
+</p>
+</div>
+
+<div class="contact-grid">
+
+<article class="contact-card">
+<div class="contact-icon" aria-hidden="true">✉</div>
+<h2>Email</h2>
+<p>Send an email for questions and event inquiries.</p>
+<p style="margin-top:14px">
+<a href="mailto:brandenkamwo@gmail.com">brandenkamwo@gmail.com</a>
+</p>
+</article>
+
+<article class="contact-card">
+<div class="contact-icon" aria-hidden="true">☎</div>
+<h2>Phone</h2>
+<p>Reach out by phone for general inquiries.</p>
+<p style="margin-top:14px">
+<a href="tel:+18562420489">(856) 242-0489</a>
+</p>
+</article>
+
+<article class="contact-card">
+<div class="contact-icon" aria-hidden="true">◉</div>
+<h2>WhatsApp</h2>
+<p>Connect through WhatsApp for a convenient message.</p>
+<p style="margin-top:14px">
+<a href="https://wa.me/18562420489" target="_blank" rel="noopener noreferrer">MESSAGE ON WHATSAPP</a>
+</p>
+</article>
+
+<article class="contact-card">
+<div class="contact-icon" aria-hidden="true">♫</div>
+<h2>YouTube</h2>
+<p>Explore DJ Tamwo's music, mixes, and videos.</p>
+<p style="margin-top:14px">
+<a href="https://www.youtube.com/@DEEJAYTAMWO237" target="_blank" rel="noopener noreferrer">VISIT YOUTUBE CHANNEL</a>
+</p>
+</article>
+
+</div>
+
+<div class="contact-bottom">
+<h2>HAVE AN EVENT COMING UP?</h2>
+<p>Let's bring the music, energy, and atmosphere to your celebration.</p>
+<a class="button" href="booking.html">START A BOOKING REQUEST</a>
+</div>
+
+</div>
+</section>
+
+</main>
+
+<footer>
+<p><strong>DJ TAMWO</strong></p>
+<p>Bringing Every Celebration to Life!</p>
+<p>© 2026 DJ Tamwo. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
