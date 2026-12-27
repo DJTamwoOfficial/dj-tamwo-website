@@ -4,9 +4,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>DJ Tamwo | Bringing Every Celebration to Life!</title>
 
 <style>
+:root {
+  --black: #080b09;
+  --dark: #101713;
+  --green: #087443;
+  --gold: #d9ad45;
+  --light: #f5f0e5;
+  --red: #c93636;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -15,182 +25,318 @@
 }
 
 body {
-  background: #080d09;
-  color: #f5f2e9;
-  font-family: Arial, sans-serif;
-  line-height: 1.7;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--black);
+  color: var(--light);
+  line-height: 1.6;
 }
 
 header {
-  background: #080b09;
-  border-bottom: 2px solid #b99a45;
-  padding: 25px 20px;
+  background: rgba(5, 10, 7, 0.97);
+  border-bottom: 1px solid rgba(217,173,69,.45);
+  padding: 15px 6%;
   display: flex;
-  flex-direction: column;
-  justify-content: center;
   align-items: center;
-  gap: 18px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
 }
 
 .site-logo {
-  width: 220px;
-  height: auto;
-  max-height: 220px;
+  width: 100px;
+  height: 100px;
   object-fit: contain;
   display: block;
 }
 
 nav {
   display: flex;
-  justify-content: center;
   flex-wrap: wrap;
-  gap: 25px;
+  gap: 22px;
 }
 
 nav a {
-  color: #f5f2e9;
+  color: var(--light);
   text-decoration: none;
   font-weight: bold;
   transition: .3s;
 }
 
 nav a:hover {
-  color: #e1c36b;
+  color: var(--gold);
 }
 
 .hero {
-  min-height: 570px;
-  padding: 120px 20px;
-  text-align: center;
+  min-height: 620px;
   display: flex;
-  flex-direction: column;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 70px 20px;
   background:
-    radial-gradient(ellipse at center, #28402b 0%, transparent 60%),
-    repeating-linear-gradient(45deg, #111b13 0px, #111b13 2px, #0a100c 2px, #0a100c 14px);
-  border-bottom: 2px solid #b99a45;
+    linear-gradient(rgba(0,0,0,.62), rgba(0,0,0,.78)),
+    url("DJ%20Tamwo_%20Bringing%20Celebrations%20to%20Life.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.hero-content {
+  max-width: 850px;
 }
 
 .hero h1 {
-  color: #e5c76d;
-  font-size: clamp(48px, 9vw, 85px);
-  letter-spacing: 6px;
-  text-shadow: 0 0 25px #b99a4560;
-}
-
-.hero h2 {
-  font-size: 23px;
-  margin: 15px 0;
+  font-size: clamp(42px, 7vw, 76px);
+  color: var(--gold);
+  letter-spacing: 3px;
+  text-shadow: 0 3px 15px #000;
 }
 
 .hero p {
-  max-width: 680px;
-  color: #ddd8c9;
+  font-size: clamp(19px, 3vw, 27px);
+  margin: 15px 0 30px;
 }
 
-.btn {
+.hero-button,
+.submit-button {
   display: inline-block;
-  margin-top: 25px;
-  padding: 14px 30px;
-  background: linear-gradient(135deg, #e7cb75, #a98531);
-  color: #090d09;
-  text-decoration: none;
+  background: var(--gold);
+  color: #111;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 5px;
   font-weight: bold;
-  letter-spacing: 1px;
-  border-radius: 4px;
+  text-decoration: none;
+  cursor: pointer;
   transition: .3s;
 }
 
-.btn:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 0 22px #d4b45a80;
+.hero-button:hover,
+.submit-button:hover {
+  background: var(--green);
+  color: white;
+  transform: translateY(-3px);
 }
 
 section {
-  padding: 85px 8%;
+  padding: 75px 8%;
+}
+
+.section-title {
+  color: var(--gold);
   text-align: center;
-}
-
-section h2 {
-  color: #e1c36b;
   font-size: 34px;
-  margin-bottom: 22px;
-  letter-spacing: 1px;
+  margin-bottom: 30px;
 }
 
-section p {
-  max-width: 780px;
+.section-intro {
+  max-width: 800px;
+  margin: 0 auto 35px;
+  text-align: center;
+  color: #ddd;
+}
+
+.about-content {
+  max-width: 900px;
   margin: auto;
-  color: #d4d5ce;
+  text-align: center;
+  font-size: 18px;
+}
+
+.cameroon {
+  background: linear-gradient(120deg, #101713, #17241b);
+  border-top: 1px solid rgba(217,173,69,.25);
+  border-bottom: 1px solid rgba(217,173,69,.25);
+}
+
+.cameroon h2 {
+  color: var(--gold);
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 30px;
 }
 
 .cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
   gap: 22px;
-  margin-top: 35px;
+  max-width: 1100px;
+  margin: auto;
 }
 
 .card {
-  background: linear-gradient(145deg, #17251a, #0d140f);
-  border: 1px solid #806b37;
-  padding: 32px 22px;
-  border-radius: 8px;
+  background: #151d18;
+  padding: 28px 22px;
+  text-align: center;
+  border: 1px solid rgba(217,173,69,.35);
+  border-radius: 9px;
   transition: .3s;
 }
 
 .card:hover {
   transform: translateY(-6px);
-  border-color: #e1c36b;
-  box-shadow: 0 8px 25px #0008;
+  border-color: var(--gold);
 }
 
 .card h3 {
-  color: #e1c36b;
-  margin-bottom: 12px;
+  color: var(--gold);
+  margin-bottom: 10px;
 }
 
-#about {
-  background: #0d130e;
+.card p {
+  color: #ddd;
 }
 
-#music {
-  background: #101a12;
+.music-section {
+  text-align: center;
+  background: #101713;
 }
 
-#booking {
-  background: #0d130e;
+.music-section p {
+  margin-bottom: 25px;
+}
+
+.why-section {
+  background: linear-gradient(120deg, #101713, #080b09);
+}
+
+/* BOOKING FORM */
+
+.booking-section {
+  background: linear-gradient(145deg, #101713, #080b09);
+}
+
+.booking-layout {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 35px;
+  align-items: start;
+}
+
+.booking-info,
+.booking-form {
+  background: #151d18;
+  padding: 28px;
+  border: 1px solid rgba(217,173,69,.4);
+  border-radius: 10px;
+}
+
+.booking-info h3,
+.booking-form h3 {
+  color: var(--gold);
+  margin-bottom: 15px;
+  font-size: 23px;
+}
+
+.contact-item {
+  margin: 18px 0;
+  overflow-wrap: anywhere;
+}
+
+.contact-item a {
+  color: var(--gold);
+  text-decoration: none;
+}
+
+.contact-item a:hover {
+  text-decoration: underline;
+}
+
+.booking-form label {
+  display: block;
+  margin: 14px 0 6px;
+  font-weight: bold;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  width: 100%;
+  padding: 12px;
+  background: #080b09;
+  color: white;
+  border: 1px solid #526154;
+  border-radius: 5px;
+  font: inherit;
+}
+
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus {
+  outline: 2px solid var(--gold);
+  border-color: var(--gold);
+}
+
+.booking-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.booking-form .submit-button {
+  width: 100%;
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+.form-note {
+  color: #c9c9c9;
+  font-size: 13px;
+  margin-top: 15px;
+}
+
+.calendar-wrap {
+  max-width: 1000px;
+  margin: 45px auto 0;
+  text-align: center;
+}
+
+.calendar-wrap h3 {
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+
+.calendar-frame {
+  width: 100%;
+  height: 450px;
+  border: 1px solid rgba(217,173,69,.4);
+  border-radius: 8px;
+  background: white;
 }
 
 footer {
   background: #050806;
-  border-top: 2px solid #a98a42;
+  border-top: 1px solid rgba(217,173,69,.4);
   text-align: center;
-  padding: 40px 20px;
+  padding: 30px 15px;
+  color: #bbb;
 }
 
-footer h3 {
-  color: #e1c36b;
-  letter-spacing: 3px;
+footer strong {
+  color: var(--gold);
 }
 
-footer p {
-  color: #aaa;
-  margin-top: 8px;
-}
-
-@media(max-width: 650px) {
-  .site-logo {
-    width: 180px;
+@media (max-width: 700px) {
+  header {
+    justify-content: center;
   }
 
   nav {
-    gap: 15px;
+    justify-content: center;
+    gap: 14px;
   }
 
   .hero {
-    padding: 90px 20px;
+    min-height: 500px;
+  }
+
+  section {
+    padding: 55px 6%;
+  }
+
+  .calendar-frame {
+    height: 400px;
   }
 }
 </style>
@@ -199,7 +345,11 @@ footer p {
 <body>
 
 <header>
-  <img class="site-logo" src="a_vibrant_high_gloss_graphic_logo_poster_on_blac.png" alt="DEEJAY TAMWO">
+  <img
+    class="site-logo"
+    src="a_vibrant_high_gloss_graphic_logo_poster_on_blac.png"
+    alt="DJ Tamwo logo"
+  >
 
   <nav>
     <a href="#home">Home</a>
@@ -210,66 +360,298 @@ footer p {
   </nav>
 </header>
 
-<div class="hero" id="home">
-  <h1>DJ TAMWO</h1>
-  <h2>Bringing Every Celebration to Life!</h2>
-  <p>Music meets unforgettable moments. From parties and weddings to school events and private celebrations, we bring the perfect mix of sounds, energy, and entertainment.</p>
-  <a class="btn" href="#booking">BOOK DJ TAMWO</a>
-</div>
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h1>DJ TAMWO</h1>
+    <p>Bringing Every Celebration to Life!</p>
+    <a href="#booking" class="hero-button">Request a Booking</a>
+  </div>
+</section>
 
 <section id="about">
+  <h2 class="section-title">About DJ Tamwo</h2>
+
+  <div class="about-content">
+    <p>
+      DJ Tamwo’s journey behind the decks began around 2022
+      at his sister’s Sweet 16 celebration. What started as
+      a special family occasion grew into a passion for music,
+      mixing, and entertaining people.
+    </p>
+
+    <p style="margin-top:18px;">
+      Today, DJ Tamwo brings music and energy to parties,
+      school events, weddings, and more.
+    </p>
+  </div>
+</section>
+
+<section class="cameroon">
   <h2>Cameroon Roots. Global Sound.</h2>
-  <p>DJ Tamwo's journey behind the decks began around 2022 at a family celebration. What started as a special occasion grew into a passion for music, mixing, and entertaining people. Today, DJ Tamwo brings music and energy to parties, school events, weddings, and more.</p>
+  <p class="section-intro">
+    Inspired by Cameroonian roots and a love for music from
+    around the world, DJ Tamwo brings different sounds,
+    cultures, and vibes together.
+  </p>
 </section>
 
 <section id="services">
-  <h2>Events We Bring to Life</h2>
+  <h2 class="section-title">Events & Services</h2>
+  <p class="section-intro">
+    Whatever the celebration, DJ Tamwo is ready to help
+    create an unforgettable atmosphere.
+  </p>
+
   <div class="cards">
     <div class="card">
       <h3>Parties</h3>
-      <p>Music and energy for unforgettable celebrations.</p>
+      <p>Bring energy and music to your next celebration.</p>
     </div>
+
     <div class="card">
       <h3>Weddings</h3>
-      <p>Soundtracks for special moments.</p>
+      <p>Music for memorable moments and special celebrations.</p>
     </div>
+
     <div class="card">
       <h3>School Events</h3>
-      <p>Music to bring the crowd together.</p>
+      <p>Music and entertainment for school celebrations.</p>
     </div>
+
     <div class="card">
       <h3>Private Celebrations</h3>
-      <p>Entertainment for your special occasion.</p>
+      <p>Personalized music for your special occasion.</p>
     </div>
   </div>
 </section>
 
-<section>
-  <h2>Why Choose DJ Tamwo?</h2>
+<section class="why-section">
+  <h2 class="section-title">Why Choose DJ Tamwo?</h2>
+
   <div class="cards">
-    <div class="card">All genres and all vibes</div>
-    <div class="card">Crowd-focused music</div>
-    <div class="card">Professional speakers and DJ equipment</div>
-    <div class="card">Travel available</div>
+    <div class="card">
+      <h3>All Genres, All Vibes</h3>
+      <p>Music that adapts to the crowd and the occasion.</p>
+    </div>
+
+    <div class="card">
+      <h3>Own Equipment</h3>
+      <p>
+        DJ Tamwo comes equipped with professional speakers,
+        a DJ controller, a laptop, and microphones.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Crowd-Focused</h3>
+      <p>Focused on keeping guests entertained and engaged.</p>
+    </div>
+
+    <div class="card">
+      <h3>Travel Available</h3>
+      <p>Available to travel to neighboring states.</p>
+    </div>
   </div>
 </section>
 
-<section id="music">
-  <h2>Listen to the Mix</h2>
-  <p>Explore DJ Tamwo's music and mixes on YouTube.</p>
-  <a class="btn" href="https://www.youtube.com/@DEEJAYTAMWO237" target="_blank" rel="noopener">VISIT YOUTUBE</a>
+<section class="music-section" id="music">
+  <h2 class="section-title">Music & Mixes</h2>
+  <p>
+    Discover DJ Tamwo’s music, mixes, and latest videos.
+  </p>
+
+  <a
+    class="hero-button"
+    href="https://www.youtube.com/@DEEJAYTAMWO237"
+    target="_blank"
+    rel="noopener"
+  >
+    Visit My YouTube Channel
+  </a>
 </section>
 
-<section id="booking">
-  <h2>Book DJ Tamwo</h2>
-  <p>Interested in having DJ Tamwo at your event? Reach out to discuss your date and event details.</p>
-  <p>Booking requests are subject to availability and confirmation.</p>
+<section class="booking-section" id="booking">
+  <h2 class="section-title">Book DJ Tamwo</h2>
+
+  <p class="section-intro">
+    Planning an event? Send a booking request below.
+    DJ Tamwo will review the details and contact you
+    about availability.
+  </p>
+
+  <div class="booking-layout">
+
+    <div class="booking-info">
+      <h3>Get in Touch</h3>
+
+      <p>
+        Have a question before submitting your request?
+        You can also reach out using the contact details below.
+      </p>
+
+      <div class="contact-item">
+        <strong>Email:</strong><br>
+        <a href="mailto:brandenkamwo@gmail.com">
+          brandenkamwo@gmail.com
+        </a>
+      </div>
+
+      <div class="contact-item">
+        <strong>Phone:</strong><br>
+        <a href="tel:+18562420489">(856) 242-0489</a>
+      </div>
+
+      <div class="contact-item">
+        <strong>WhatsApp:</strong><br>
+        <a
+          href="https://wa.me/18562420489"
+          target="_blank"
+          rel="noopener"
+        >
+          Message DJ Tamwo on WhatsApp
+        </a>
+      </div>
+
+      <p style="margin-top:22px;color:#ddd;">
+        Every event is different. Share your event details
+        so the request can be reviewed.
+      </p>
+    </div>
+
+    <form
+      class="booking-form"
+      action="https://formsubmit.co/brandenkamwo@gmail.com"
+      method="POST"
+    >
+      <h3>Booking Request Form</h3>
+
+      <input
+        type="hidden"
+        name="_subject"
+        value="New DJ Tamwo Booking Request"
+      >
+
+      <input
+        type="hidden"
+        name="_template"
+        value="table"
+      >
+
+      <input
+        type="text"
+        name="_honey"
+        style="display:none"
+        tabindex="-1"
+        autocomplete="off"
+      >
+
+      <label for="client-name">Your Name *</label>
+      <input
+        id="client-name"
+        type="text"
+        name="Client Name"
+        placeholder="Enter your name"
+        maxlength="100"
+        autocomplete="name"
+        required
+      >
+
+      <label for="client-email">Your Email *</label>
+      <input
+        id="client-email"
+        type="email"
+        name="email"
+        placeholder="Enter your email"
+        maxlength="150"
+        autocomplete="email"
+        required
+      >
+
+      <label for="event-type">Type of Event *</label>
+      <select id="event-type" name="Event Type" required>
+        <option value="">Choose an event</option>
+        <option>Birthday Party</option>
+        <option>Wedding</option>
+        <option>School Event</option>
+        <option>Private Celebration</option>
+        <option>Other</option>
+      </select>
+
+      <label for="event-date">Event Date *</label>
+      <input
+        id="event-date"
+        type="date"
+        name="Event Date"
+        required
+      >
+
+      <label for="event-location">Event City or Venue *</label>
+      <input
+        id="event-location"
+        type="text"
+        name="Event City or Venue"
+        placeholder="Enter the city or venue"
+        maxlength="150"
+        required
+      >
+
+      <label for="guest-count">Estimated Number of Guests</label>
+      <select id="guest-count" name="Estimated Guests">
+        <option value="">Choose an estimate</option>
+        <option>Under 50</option>
+        <option>50–100</option>
+        <option>101–200</option>
+        <option>201–300</option>
+        <option>More than 300</option>
+        <option>Not sure yet</option>
+      </select>
+
+      <label for="music-requests">Music Requests & Additional Details</label>
+      <textarea
+        id="music-requests"
+        name="Music Requests and Details"
+        placeholder="Tell us about the event, music preferences, and anything else important."
+        maxlength="2000"
+      ></textarea>
+
+      <button type="submit" class="submit-button">
+        Send Booking Request
+      </button>
+
+      <p class="form-note">
+        This is a request only, not a confirmed booking.
+        DJ Tamwo will review the details and contact you.
+        A date is not reserved until the booking is approved.
+      </p>
+    </form>
+
+  </div>
+
+  <div class="calendar-wrap">
+    <h3>Booking Availability</h3>
+
+    <p class="section-intro">
+      Check the calendar for dates marked as busy.
+      Availability is subject to confirmation.
+    </p>
+
+    <iframe
+      class="calendar-frame"
+      src="https://calendar.google.com/calendar/embed?src=c_be3ac6d10702b5f1fcdaf8c5049f7a80f385c17e47e4e6172e819a365b14a4d7%40group.calendar.google.com&ctz=America%2FNew_York"
+      title="DJ Tamwo booking availability calendar"
+      loading="lazy"
+    ></iframe>
+  </div>
 </section>
+
+</main>
 
 <footer>
-  <h3>🇨🇲 DEEJAY TAMWO</h3>
+  <p><strong>DJ TAMWO</strong></p>
   <p>Bringing Every Celebration to Life!</p>
-  <p>© 2026 DJ Tamwo. All rights reserved.</p>
+  <p>&copy; 2026 DJ Tamwo. All rights reserved.</p>
 </footer>
 
 </body>
