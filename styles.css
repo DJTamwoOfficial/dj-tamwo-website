@@ -9,7 +9,6 @@
   --gold: #e4bd62;
   --light: #f7f3e9;
   --muted: #c3c9c2;
-  --red: #c93636;
 }
 
 * {
@@ -24,9 +23,7 @@ html {
 
 body {
   font-family: 'Montserrat', Arial, sans-serif;
-  background:
-    radial-gradient(ellipse at 50% 0%, #14271b 0%, transparent 55%),
-    var(--black);
+  background: var(--black);
   color: var(--light);
   line-height: 1.7;
 }
@@ -36,20 +33,20 @@ a {
 }
 
 .site-header {
-  background: rgba(4, 8, 5, .97);
-  border-bottom: 1px solid rgba(228, 189, 98, .5);
-  padding: 18px 5%;
+  background: #050806;
+  border-bottom: 1px solid rgba(228,189,98,.5);
+  padding: 20px 5%;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 15px;
+  gap: 16px;
   position: relative;
   z-index: 10;
 }
 
 .site-logo {
-  width: 112px;
-  height: 112px;
+  width: 110px;
+  height: 110px;
   object-fit: contain;
   display: block;
   margin: auto;
@@ -72,7 +69,7 @@ nav a {
   color: var(--light);
   padding: 8px 2px;
   border-bottom: 2px solid transparent;
-  transition: .25s;
+  transition: .3s;
 }
 
 nav a:hover,
@@ -81,18 +78,18 @@ nav a[aria-current="page"] {
   border-color: var(--gold);
 }
 
-/* HOMEPAGE HERO BACKGROUND */
+/* MAIN HOMEPAGE BACKGROUND */
 
 .hero {
-  min-height: 680px;
+  min-height: 700px;
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
   padding: 80px 20px;
-  background:
-    linear-gradient(rgba(0,0,0,.25), rgba(0,0,0,.55)),
-    url("https://raw.githubusercontent.com/DJTamwoOfficial/dj-tamwo-website/main/DJ%20Tamwo_%20Bringing%20Celebrations%20to%20Life.png");
+  background-image:
+    linear-gradient(rgba(0,0,0,.15), rgba(0,0,0,.45)),
+    url("./DJ%20Tamwo_%20Bringing%20Celebrations%20to%20Life.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -100,9 +97,8 @@ nav a[aria-current="page"] {
 }
 
 .hero-content {
-  max-width: 850px;
-  padding: 35px;
-  text-shadow: 0 4px 20px #000;
+  max-width: 900px;
+  padding: 30px;
 }
 
 .hero-content h1 {
@@ -110,24 +106,23 @@ nav a[aria-current="page"] {
   color: var(--gold);
   font-size: clamp(45px, 8vw, 90px);
   letter-spacing: 6px;
-  margin-bottom: 12px;
+  text-shadow: 0 5px 25px #000;
 }
 
 .hero-content p {
   color: white;
-  font-size: clamp(18px, 3vw, 25px);
+  font-size: clamp(18px, 3vw, 26px);
   margin: 15px 0 30px;
+  text-shadow: 0 3px 15px #000;
 }
 
-/* OTHER PAGE HEROES */
+/* PAGE HEADERS */
 
 .page-hero {
   text-align: center;
   padding: 110px 20px 95px;
-  background:
-    linear-gradient(120deg, rgba(0,0,0,.88), rgba(8,40,23,.8)),
-    radial-gradient(circle at center, #1c5031, #080b09 75%);
-  border-bottom: 1px solid rgba(228,189,98,.25);
+  background: linear-gradient(120deg, #050806, #10351f, #080b09);
+  border-bottom: 1px solid rgba(228,189,98,.3);
 }
 
 .page-hero h1 {
@@ -142,8 +137,9 @@ nav a[aria-current="page"] {
   max-width: 760px;
   margin: auto;
   color: var(--muted);
-  font-size: 16px;
 }
+
+/* CONTENT */
 
 main section:not(.hero) {
   padding: 85px 8%;
@@ -179,8 +175,7 @@ main section:not(.hero) {
 
 .cameroon {
   background:
-    linear-gradient(110deg, rgba(4,8,5,.95), rgba(12,48,27,.85)),
-    repeating-linear-gradient(45deg, transparent 0 25px, rgba(228,189,98,.04) 25px 26px);
+    linear-gradient(110deg, #050806, #10351f, #080b09);
   border-block: 1px solid rgba(228,189,98,.3);
   text-align: center;
 }
@@ -195,6 +190,8 @@ main section:not(.hero) {
 .dark-section {
   background: linear-gradient(140deg, #101a13, #050806);
 }
+
+/* CARDS */
 
 .cards {
   display: grid;
@@ -232,6 +229,8 @@ main section:not(.hero) {
   font-size: 14px;
 }
 
+/* MUSIC AND INFO */
+
 .music-panel,
 .info-panel,
 .form-panel {
@@ -252,6 +251,8 @@ main section:not(.hero) {
 .info-panel p {
   color: var(--muted);
 }
+
+/* BUTTONS */
 
 .button {
   display: inline-block;
@@ -274,6 +275,8 @@ main section:not(.hero) {
   color: white;
   transform: translateY(-3px);
 }
+
+/* BOOKING */
 
 .booking-layout {
   max-width: 1150px;
@@ -353,6 +356,8 @@ main section:not(.hero) {
   background: white;
 }
 
+/* CONTACT */
+
 .contact-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
@@ -385,12 +390,13 @@ main section:not(.hero) {
 .contact-card a {
   color: var(--light);
   overflow-wrap: anywhere;
-  transition: .2s;
 }
 
 .contact-card a:hover {
   color: var(--gold);
 }
+
+/* FOOTER */
 
 footer {
   background: #030504;
@@ -407,6 +413,8 @@ footer strong {
   font-size: 20px;
   letter-spacing: 3px;
 }
+
+/* MOBILE */
 
 @media (max-width: 750px) {
   .site-logo {
