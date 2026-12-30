@@ -112,6 +112,87 @@
   line-height:1.8;
   margin-bottom:25px;
 }
+
+/* Equipment gallery */
+.equipment-section {
+  background:linear-gradient(145deg,#050b07,#101b13);
+  border-top:1px solid rgba(228,189,98,.25);
+  border-bottom:1px solid rgba(228,189,98,.25);
+}
+.equipment-heading {
+  text-align:center;
+  max-width:850px;
+  margin:0 auto 38px;
+}
+.equipment-heading h2 {
+  color:#e4bd62;
+  font-family:'Cinzel',serif;
+  font-size:clamp(27px,4vw,38px);
+}
+.equipment-heading p {
+  color:#c8cec8;
+  line-height:1.8;
+}
+.equipment-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:24px;
+}
+.equipment-card {
+  overflow:hidden;
+  background:#111b14;
+  border:1px solid rgba(228,189,98,.32);
+  border-radius:14px;
+  transition:transform .25s ease,border-color .25s ease;
+}
+.equipment-card:hover {
+  transform:translateY(-6px);
+  border-color:#e4bd62;
+}
+.equipment-image {
+  height:230px;
+  width:100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:18px;
+  background:radial-gradient(circle,#243529 0%,#0a110c 75%);
+}
+.equipment-image img {
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  border-radius:8px;
+}
+.equipment-image svg {
+  width:100%;
+  height:100%;
+  max-width:260px;
+}
+.equipment-info {
+  padding:22px;
+  text-align:center;
+}
+.equipment-info h3 {
+  color:#e4bd62;
+  font-family:'Cinzel',serif;
+  font-size:19px;
+  margin:0 0 10px;
+}
+.equipment-info p {
+  color:#c8cec8;
+  font-size:14px;
+  line-height:1.8;
+  margin:0;
+}
+.equipment-note {
+  text-align:center;
+  color:#aeb8af;
+  font-size:12px;
+  margin-top:25px;
+  line-height:1.7;
+}
+
 @media(max-width:750px) {
   .about-story {
     grid-template-columns:1fr;
@@ -125,6 +206,16 @@
   }
   .about-divider {
     margin:20px auto;
+  }
+  .equipment-grid {
+    grid-template-columns:repeat(auto-fit,minmax(155px,1fr));
+    gap:14px;
+  }
+  .equipment-image {
+    height:175px;
+  }
+  .equipment-info {
+    padding:17px 12px;
   }
 }
 </style>
@@ -214,6 +305,118 @@ Inspired by Cameroonian roots and a love for music from around the world, DJ Tam
 </article>
 
 </div>
+</div>
+</section>
+
+<!-- DJ EQUIPMENT GALLERY -->
+<section class="equipment-section">
+<div class="content">
+
+<div class="equipment-heading">
+<h2>THE DJ TAMWO SETUP</h2>
+<div class="about-divider" style="margin:20px auto"></div>
+<p>
+A look at the equipment that helps bring the music and energy to every celebration.
+</p>
+</div>
+
+<div class="equipment-grid">
+
+<!-- SPEAKERS -->
+<article class="equipment-card">
+<div class="equipment-image">
+<img src="equipment-speakers.webp" alt="DJ Tamwo speaker setup with speakers and stands">
+</div>
+<div class="equipment-info">
+<h3>SPEAKER SYSTEM</h3>
+<p>Professional Alto speakers and stands for delivering sound at events.</p>
+</div>
+</article>
+
+<!-- DDJ SX CONTROLLER ILLUSTRATION -->
+<article class="equipment-card">
+<div class="equipment-image">
+<svg viewBox="0 0 300 190" role="img" aria-label="Illustration of a Pioneer DDJ-SX DJ controller">
+<rect x="12" y="34" width="276" height="125" rx="12" fill="#171b19" stroke="#d5ad50" stroke-width="3"/>
+<rect x="25" y="45" width="250" height="103" rx="7" fill="#292e2b"/>
+<circle cx="82" cy="91" r="34" fill="#111" stroke="#aaa" stroke-width="3"/>
+<circle cx="82" cy="91" r="9" fill="#777"/>
+<circle cx="218" cy="91" r="34" fill="#111" stroke="#aaa" stroke-width="3"/>
+<circle cx="218" cy="91" r="9" fill="#777"/>
+<rect x="137" y="57" width="26" height="65" rx="4" fill="#101311" stroke="#888"/>
+<rect x="143" y="65" width="14" height="15" rx="2" fill="#d5ad50"/>
+<rect x="143" y="91" width="14" height="22" rx="2" fill="#777"/>
+<g fill="#d5ad50">
+<circle cx="42" cy="59" r="4"/><circle cx="56" cy="59" r="4"/>
+<circle cx="244" cy="59" r="4"/><circle cx="258" cy="59" r="4"/>
+</g>
+<g fill="#777">
+<circle cx="43" cy="132" r="5"/><circle cx="58" cy="132" r="5"/>
+<circle cx="242" cy="132" r="5"/><circle cx="257" cy="132" r="5"/>
+</g>
+<text x="150" y="176" fill="#e4bd62" font-size="11" text-anchor="middle" font-family="Arial">DJ CONTROLLER</text>
+</svg>
+</div>
+<div class="equipment-info">
+<h3>DDJ-SX CONTROLLER</h3>
+<p>The DJ controller used for mixing tracks and managing the music.</p>
+</div>
+</article>
+
+<!-- MICROPHONE ILLUSTRATION -->
+<article class="equipment-card">
+<div class="equipment-image">
+<svg viewBox="0 0 300 190" role="img" aria-label="Illustration of a handheld microphone">
+<defs>
+<linearGradient id="micbody" x1="0" x2="1">
+<stop offset="0" stop-color="#555"/>
+<stop offset=".5" stop-color="#ddd"/>
+<stop offset="1" stop-color="#555"/>
+</linearGradient>
+</defs>
+<g transform="rotate(-25 150 95)">
+<rect x="125" y="35" width="50" height="92" rx="23" fill="url(#micbody)" stroke="#e4bd62" stroke-width="2"/>
+<path d="M130 56 Q150 18 170 56 L170 68 L130 68Z" fill="#222" stroke="#999" stroke-width="2"/>
+<path d="M136 48 L164 48 M132 56 L168 56 M130 64 L170 64" stroke="#aaa" stroke-width="2"/>
+<rect x="136" y="115" width="28" height="48" rx="8" fill="#222" stroke="#999" stroke-width="2"/>
+<rect x="143" y="128" width="14" height="5" rx="2" fill="#e4bd62"/>
+</g>
+<text x="150" y="180" fill="#e4bd62" font-size="11" text-anchor="middle" font-family="Arial">HANDHELD MICROPHONE</text>
+</svg>
+</div>
+<div class="equipment-info">
+<h3>MICROPHONES</h3>
+<p>Microphones for announcements, hosting, and audience interaction.</p>
+</div>
+</article>
+
+<!-- LAPTOP ILLUSTRATION -->
+<article class="equipment-card">
+<div class="equipment-image">
+<svg viewBox="0 0 300 190" role="img" aria-label="Illustration of a laptop used for DJing">
+<rect x="62" y="27" width="176" height="112" rx="8" fill="#151917" stroke="#d5ad50" stroke-width="3"/>
+<rect x="72" y="37" width="156" height="91" rx="3" fill="#172a20"/>
+<g stroke="#e4bd62" stroke-width="3" fill="none">
+<path d="M88 93 L104 77 L120 100 L137 62 L153 90 L169 72 L186 97 L210 59"/>
+<path d="M88 109 H210"/>
+</g>
+<path d="M45 142 H255 L237 157 H63Z" fill="#888" stroke="#d5ad50" stroke-width="2"/>
+<path d="M126 144 H174 L169 150 H131Z" fill="#333"/>
+<text x="150" y="180" fill="#e4bd62" font-size="11" text-anchor="middle" font-family="Arial">DJ LAPTOP</text>
+</svg>
+</div>
+<div class="equipment-info">
+<h3>LAPTOP</h3>
+<p>Used to manage music, playlists, and the DJ software during performances.</p>
+</div>
+</article>
+
+</div>
+
+<p class="equipment-note">
+The speaker photo shows the speaker setup. The other equipment visuals are illustrations.
+</p>
+
 </div>
 </section>
 
