@@ -2,387 +2,340 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About DJ Tamwo | The Story Behind the Sound</title>
-<link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about DJ Tamwo, his journey, equipment, and passion for bringing every celebration to life.">
+  <title>About DJ Tamwo | Bringing Every Celebration to Life!</title>
+  <link rel="stylesheet" href="styles.css">
 
-<style>
-.about-hero {
-  text-align:center;
-  padding:90px 20px;
-  background:linear-gradient(rgba(3,10,6,.78),rgba(3,10,6,.9)),
-  url("./DJ%20Tamwo_%20Bringing%20Celebrations%20to%20Life.png") center/cover no-repeat;
-}
-.about-hero h1 {
-  color:#e4bd62;
-  font-family:'Cinzel',serif;
-  font-size:clamp(34px,6vw,58px);
-}
-.about-story {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  align-items:center;
-  gap:55px;
-  max-width:1100px;
-  margin:auto;
-}
-.about-photo-frame {
-  max-width:440px;
-  margin:auto;
-  padding:10px;
-  background:linear-gradient(135deg,#087443,#e4bd62,#b52d32);
-  border-radius:15px;
-  box-shadow:0 20px 45px rgba(0,0,0,.4);
-}
-.about-photo {
-  display:block;
-  width:100%;
-  aspect-ratio:4/5;
-  object-fit:cover;
-  object-position:center top;
-  border-radius:9px;
-}
-.about-photo-caption {
-  text-align:center;
-  color:#e4bd62;
-  font-family:'Cinzel',serif;
-  letter-spacing:3px;
-  font-size:13px;
-  margin-top:16px;
-}
-.about-copy h2,.about-section h2 {
-  color:#e4bd62;
-  font-family:'Cinzel',serif;
-  font-size:clamp(27px,4vw,38px);
-}
-.about-copy p,.about-section p {
-  color:#c8cec8;
-  line-height:1.95;
-  margin-bottom:17px;
-}
-.about-divider {
-  width:75px;
-  height:3px;
-  background:linear-gradient(90deg,#087443,#e4bd62,#c93636);
-  margin:20px 0;
-}
-.about-section {
-  text-align:center;
-  background:linear-gradient(145deg,#07130b,#101c13);
-  border-top:1px solid rgba(228,189,98,.25);
-  border-bottom:1px solid rgba(228,189,98,.25);
-}
-.about-section .content {
-  max-width:900px;
-}
-.about-features {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:22px;
-  margin-top:35px;
-}
-.about-feature {
-  padding:30px 22px;
-  background:#111b14;
-  border:1px solid rgba(228,189,98,.3);
-  border-radius:12px;
-}
-.about-feature h3 {
-  color:#e4bd62;
-  font-family:'Cinzel',serif;
-}
-.about-feature p {
-  color:#c8cec8;
-  font-size:14px;
-  line-height:1.8;
-}
-.about-cta {
-  text-align:center;
-  max-width:900px;
-  margin:auto;
-}
-.about-cta h2 {
-  color:#e4bd62;
-  font-family:'Cinzel',serif;
-  font-size:clamp(27px,4vw,38px);
-}
-.about-cta p {
-  color:#c8cec8;
-  line-height:1.8;
-  margin-bottom:25px;
-}
+  <style>
+    .about-hero {
+      text-align: center;
+      padding: 100px 20px 70px;
+      background: linear-gradient(rgba(0,0,0,.75), rgba(0,0,0,.9)),
+        url("DJ%20Tamwo_%20Bringing%20Celebrations%20to%20Life.png") center/cover;
+    }
 
-/* Equipment gallery */
-.equipment-section {
-  background:linear-gradient(145deg,#050b07,#101b13);
-  border-top:1px solid rgba(228,189,98,.25);
-  border-bottom:1px solid rgba(228,189,98,.25);
-}
-.equipment-heading {
-  text-align:center;
-  max-width:850px;
-  margin:0 auto 38px;
-}
-.equipment-heading h2 {
-  color:#e4bd62;
-  font-family:'Cinzel',serif;
-  font-size:clamp(27px,4vw,38px);
-}
-.equipment-heading p {
-  color:#c8cec8;
-  line-height:1.8;
-}
-.equipment-grid {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:24px;
-}
-.equipment-card {
-  overflow:hidden;
-  background:#111b14;
-  border:1px solid rgba(228,189,98,.32);
-  border-radius:14px;
-  transition:transform .25s ease,border-color .25s ease;
-}
-.equipment-card:hover {
-  transform:translateY(-6px);
-  border-color:#e4bd62;
-}
-.equipment-image {
-  height:230px;
-  width:100%;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  padding:18px;
-  background:radial-gradient(circle,#243529 0%,#0a110c 75%);
-}
-.equipment-image img {
-  width:100%;
-  height:100%;
-  object-fit:contain;
-  border-radius:8px;
-}
-.equipment-info {
-  padding:22px;
-  text-align:center;
-}
-.equipment-info h3 {
-  color:#e4bd62;
-  font-family:'Cinzel',serif;
-  font-size:19px;
-  margin:0 0 10px;
-}
-.equipment-info p {
-  color:#c8cec8;
-  font-size:14px;
-  line-height:1.8;
-  margin:0;
-}
-.equipment-note {
-  text-align:center;
-  color:#aeb8af;
-  font-size:12px;
-  margin-top:25px;
-  line-height:1.7;
-}
+    .about-hero h1 {
+      color: #d6b45c;
+      font-family: 'Cinzel', serif;
+      font-size: clamp(2.2rem, 5vw, 4rem);
+    }
 
-@media(max-width:750px) {
-  .about-story {
-    grid-template-columns:1fr;
-    gap:35px;
-  }
-  .about-photo-frame {
-    max-width:390px;
-  }
-  .about-copy {
-    text-align:center;
-  }
-  .about-divider {
-    margin:20px auto;
-  }
-  .equipment-grid {
-    grid-template-columns:repeat(auto-fit,minmax(155px,1fr));
-    gap:14px;
-  }
-  .equipment-image {
-    height:175px;
-  }
-  .equipment-info {
-    padding:17px 12px;
-  }
-}
-</style>
+    .about-hero p {
+      max-width: 700px;
+      margin: 15px auto;
+      color: #eee;
+    }
+
+    .about-section {
+      max-width: 1150px;
+      margin: auto;
+      padding: 75px 22px;
+    }
+
+    .about-section h2 {
+      color: #d6b45c;
+      font-family: 'Cinzel', serif;
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .about-intro {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .about-photo {
+      width: 100%;
+      max-height: 520px;
+      object-fit: cover;
+      border-radius: 15px;
+      border: 1px solid #b99a45;
+      box-shadow: 0 10px 35px rgba(0,0,0,.4);
+    }
+
+    .about-copy {
+      color: #ddd;
+      line-height: 1.9;
+    }
+
+    .origin-section {
+      background: #111;
+      border-top: 1px solid rgba(214,180,92,.3);
+      border-bottom: 1px solid rgba(214,180,92,.3);
+    }
+
+    .origin-content {
+      max-width: 1050px;
+      margin: auto;
+      padding: 75px 22px;
+      text-align: center;
+    }
+
+    .origin-content p {
+      color: #ddd;
+      line-height: 1.8;
+      max-width: 750px;
+      margin: 15px auto 30px;
+    }
+
+    .origin-photo {
+      width: 100%;
+      max-width: 750px;
+      max-height: 520px;
+      object-fit: contain;
+      border-radius: 15px;
+      border: 2px solid #d6b45c;
+      background: #080808;
+      box-shadow: 0 12px 35px rgba(0,0,0,.5);
+    }
+
+    .origin-caption {
+      color: #d6b45c !important;
+      font-family: 'Cinzel', serif;
+      font-size: 1.1rem;
+      margin-top: 20px !important;
+    }
+
+    .equipment-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      margin-top: 35px;
+    }
+
+    .equipment-card {
+      background: #151515;
+      border: 1px solid rgba(214,180,92,.3);
+      border-radius: 14px;
+      overflow: hidden;
+      transition: transform .3s ease, border-color .3s ease;
+    }
+
+    .equipment-card:hover {
+      transform: translateY(-6px);
+      border-color: #d6b45c;
+    }
+
+    .equipment-card img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .equipment-card h3 {
+      color: #d6b45c;
+      padding: 18px 18px 5px;
+      font-family: 'Cinzel', serif;
+    }
+
+    .equipment-card p {
+      color: #ccc;
+      padding: 0 18px 20px;
+      line-height: 1.6;
+    }
+
+    .equipment-note {
+      color: #aaa;
+      text-align: center;
+      font-size: .85rem;
+      margin-top: 22px;
+    }
+
+    .about-cta {
+      text-align: center;
+      padding: 75px 20px;
+      background: linear-gradient(135deg, #10251b, #080808);
+    }
+
+    .about-cta h2 {
+      color: #d6b45c;
+      font-family: 'Cinzel', serif;
+    }
+
+    .about-cta p {
+      color: #ddd;
+      margin: 15px auto 25px;
+    }
+
+    .about-cta a {
+      display: inline-block;
+      padding: 14px 28px;
+      background: #d6b45c;
+      color: #080808;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 5px;
+      transition: .3s;
+    }
+
+    .about-cta a:hover {
+      background: #f0d58a;
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 750px) {
+      .about-intro {
+        grid-template-columns: 1fr;
+      }
+
+      .about-photo {
+        max-height: 450px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
 <header class="site-header">
-<a href="index.html">
-<img class="site-logo" src="a_vibrant_high_gloss_graphic_logo_poster_on_blac.png" alt="DJ Tamwo logo">
-</a>
-<nav aria-label="Main navigation">
-<a href="index.html">Home</a>
-<a href="about.html" aria-current="page">About</a>
-<a href="services.html">Services</a>
-<a href="music.html">Music</a>
-<a href="booking.html">Booking</a>
-<a href="contact.html">Contact</a>
-</nav>
+  <a href="index.html" aria-label="DJ Tamwo home">
+    <img class="site-logo"
+      src="a_vibrant_high_gloss_graphic_logo_poster_on_blac.png"
+      alt="DJ Tamwo logo">
+  </a>
+
+  <nav class="main-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="music.html">Music</a>
+    <a href="booking.html">Booking</a>
+    <a href="contact.html">Contact</a>
+  </nav>
 </header>
 
 <main>
 
-<section class="about-hero">
-<p>GET TO KNOW THE DJ</p>
-<h1>THE STORY BEHIND THE SOUND</h1>
-<p>Music. Passion. Culture. Energy.</p>
-</section>
+  <section class="about-hero">
+    <h1>THE STORY BEHIND THE MUSIC</h1>
+    <p>
+      Every great celebration has a soundtrack.
+      Discover the passion, journey, and energy behind DJ Tamwo.
+    </p>
+  </section>
 
-<section>
-<div class="content about-story">
+  <section class="about-section">
+    <div class="about-intro">
+      <div>
+        <img class="about-photo"
+          src="dj-tamwo-portrait.png"
+          alt="Portrait of DJ Tamwo">
+      </div>
 
-<div>
-<div class="about-photo-frame">
-<img class="about-photo" src="dj-tamwo-portrait.png" alt="Portrait of DJ Tamwo">
-</div>
-<p class="about-photo-caption">DEEJAY TAMWO</p>
-</div>
+      <div class="about-copy">
+        <h2>MEET DJ TAMWO</h2>
 
-<div class="about-copy">
-<h2>MEET DJ TAMWO</h2>
-<div class="about-divider"></div>
+        <p>
+          DJ Tamwo’s journey behind the decks began around 2022
+          at his sister’s Sweet 16 celebration. What started as a
+          special family occasion grew into a passion for music,
+          mixing, and entertaining people.
+        </p>
 
-<p>
-DJ Tamwo's journey behind the decks began around 2022 at his sister's Sweet 16 celebration. What started as a special family occasion grew into a passion for music, mixing, and entertaining people.
-</p>
+        <p>
+          Today, DJ Tamwo brings music and energy to parties,
+          school events, weddings, and more. With a love for
+          different genres and a crowd-focused approach, every
+          event is an opportunity to create memorable moments.
+        </p>
 
-<p>
-Today, DJ Tamwo brings music and energy to parties, school events, weddings, and more. His goal is to help make every celebration memorable through music and an atmosphere that brings people together.
-</p>
+        <p>
+          From the first song to the final track, the goal is simple:
+          bring the right energy and help make every celebration special.
+        </p>
+      </div>
+    </div>
+  </section>
 
-<p>
-Whether it's a big celebration or a private gathering, DJ Tamwo believes that the right music can make a moment unforgettable.
-</p>
-</div>
-</div>
-</section>
+  <section class="origin-section">
+    <div class="origin-content">
+      <h2>WHERE IT ALL BEGAN</h2>
 
-<section class="about-section">
-<div class="content">
-<h2>CAMEROON ROOTS. GLOBAL SOUND.</h2>
-<div class="about-divider" style="margin:20px auto"></div>
-<p>
-Inspired by Cameroonian roots and a love for music from around the world, DJ Tamwo brings different sounds, cultures, and vibes together.
-</p>
-</div>
-</section>
+      <p>
+        Every journey has a starting point. For DJ Tamwo, it began
+        at a special family celebration in 2022 — his sister’s
+        Sweet 16. That moment helped spark a passion that continues
+        to grow with every event.
+      </p>
 
-<section>
-<div class="content">
-<h2 class="section-title">THE DJ TAMWO EXPERIENCE</h2>
-<div class="about-features">
+      <img class="origin-photo"
+        src="elvanie%20image.jpeg"
+        alt="A memory from the Sweet 16 celebration that inspired DJ Tamwo">
 
-<article class="about-feature">
-<h3>MUSIC VARIETY</h3>
-<p>A mix of musical styles and sounds to suit different celebrations and audiences.</p>
-</article>
+      <p class="origin-caption">
+        2022 — The beginning of the journey.
+      </p>
+    </div>
+  </section>
 
-<article class="about-feature">
-<h3>PROFESSIONAL SETUP</h3>
-<p>Professional speakers, a DJ controller, a laptop, and microphones.</p>
-</article>
+  <section class="about-section">
+    <h2>THE DJ TAMWO SETUP</h2>
 
-<article class="about-feature">
-<h3>GREAT ENERGY</h3>
-<p>A crowd-focused approach that brings music, excitement, and good vibes to every event.</p>
-</article>
+    <p class="about-copy" style="text-align:center; max-width:800px; margin:auto;">
+      DJ Tamwo comes equipped with the essentials to deliver a great
+      event experience, including professional speakers, a DJ controller,
+      a laptop, and microphones.
+    </p>
 
-</div>
-</div>
-</section>
+    <div class="equipment-grid">
 
-<section class="equipment-section">
-<div class="content">
+      <div class="equipment-card">
+        <img src="equipment-speakers.webp"
+          alt="DJ speaker setup">
+        <h3>Professional Speakers</h3>
+        <p>Helping bring the music and energy to every celebration.</p>
+      </div>
 
-<div class="equipment-heading">
-<h2>THE DJ TAMWO SETUP</h2>
-<div class="about-divider" style="margin:20px auto"></div>
-<p>
-A look at the equipment that helps bring the music and energy to every celebration.
-</p>
-</div>
+      <div class="equipment-card">
+        <img
+          src="https://m.cdn.sera.to/v3/hardware/pioneer/ddj-sx/hero-shot/pioneer-ddj-sx-hero-shot-xl.jpg"
+          alt="Pioneer DDJ-SX DJ controller">
+        <h3>DJ Controller</h3>
+        <p>The center of the mixing setup, bringing tracks together.</p>
+      </div>
 
-<div class="equipment-grid">
+      <div class="equipment-card">
+        <img
+          src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=700&q=85"
+          alt="Microphone">
+        <h3>Microphones</h3>
+        <p>For announcements, introductions, and event moments.</p>
+      </div>
 
-<article class="equipment-card">
-<div class="equipment-image">
-<img src="equipment-speakers.webp" alt="DJ Tamwo speaker setup with speakers and stands">
-</div>
-<div class="equipment-info">
-<h3>SPEAKER SYSTEM</h3>
-<p>Professional Alto speakers and stands for delivering sound at events.</p>
-</div>
-</article>
+      <div class="equipment-card">
+        <img
+          src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=700&q=85"
+          alt="Laptop">
+        <h3>Laptop</h3>
+        <p>Helping organize music and prepare for each event.</p>
+      </div>
 
-<article class="equipment-card">
-<div class="equipment-image">
-<img
-src="https://m.cdn.sera.to/v3/hardware/pioneer/ddj-sx/hero-shot/pioneer-ddj-sx-hero-shot-xl.jpg"
-alt="Pioneer DDJ-SX DJ controller">
-</div>
-<div class="equipment-info">
-<h3>DDJ-SX CONTROLLER</h3>
-<p>The Pioneer DDJ-SX controller used for mixing tracks and managing the music.</p>
-</div>
-</article>
+    </div>
 
-<article class="equipment-card">
-<div class="equipment-image">
-<img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=700&q=85" alt="Handheld microphones">
-</div>
-<div class="equipment-info">
-<h3>MICROPHONES</h3>
-<p>Microphones for announcements, hosting, and audience interaction.</p>
-</div>
-</article>
+    <p class="equipment-note">
+      The speaker photo shows the speaker setup. The other equipment
+      photos are representative illustrations.
+    </p>
+  </section>
 
-<article class="equipment-card">
-<div class="equipment-image">
-<img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=700&q=85" alt="Laptop computer">
-</div>
-<div class="equipment-info">
-<h3>LAPTOP</h3>
-<p>Used to manage music, playlists, and DJ software during performances.</p>
-</div>
-</article>
-
-</div>
-
-<p class="equipment-note">
-The speaker photo shows the speaker setup. The other equipment photos are representative illustrations.
-</p>
-
-</div>
-</section>
-
-<section>
-<div class="content">
-<div class="about-cta">
-<h2>LET'S MAKE IT MEMORABLE</h2>
-<p>Have an event coming up? Let's bring the music and energy to your celebration.</p>
-<a class="button" href="booking.html">REQUEST A BOOKING</a>
-</div>
-</div>
-</section>
+  <section class="about-cta">
+    <h2>LET'S MAKE YOUR EVENT UNFORGETTABLE</h2>
+    <p>Have a celebration coming up? Let's bring it to life with music.</p>
+    <a href="booking.html">REQUEST A BOOKING</a>
+  </section>
 
 </main>
 
-<footer>
-<p><strong>DJ TAMWO</strong></p>
-<p>Bringing Every Celebration to Life!</p>
-<p>© 2026 DJ Tamwo. All rights reserved.</p>
+<footer class="site-footer">
+  <p>© 2026 DJ Tamwo. All Rights Reserved.</p>
+  <p>Bringing Every Celebration to Life!</p>
+  <a href="https://www.youtube.com/@DEEJAYTAMWO237"
+    target="_blank" rel="noopener noreferrer">YouTube</a>
 </footer>
 
 </body>
